@@ -4,7 +4,7 @@ repository_id = 1514953333
 categories = ["tools"]
 path = "plugins/winc-projects-manager"
 version = "0.1.0"
-commit = "9e7f6a91d912bf112edb64772e2c4124e993bb52"
+commit = "1e60e199ce77c47c52d0d2e796d422843f70871c"
 
 [[authors]]
 name = "ZhengqiaoWang"
