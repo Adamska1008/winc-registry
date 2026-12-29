@@ -1735,6 +1735,47 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Shows the file, project and Git repository you are working on in your Discord status.",
+        "zh-CN": "在 Discord 状态中显示正在编辑的文件、项目和 Git 仓库。",
+        "zh-Hant": "在 Discord 狀態中顯示正在編輯的檔案、專案和 Git 儲存庫。"
+      },
+      "detailSha256": "1d4bd7ec64977811de43246b0f2a4383310f62c737294bb064d78a1e3a67b68b",
+      "download": {
+        "filesSha256": "c750b9b00da47cc1d29934b67426ce1961151cd233b83999889d3a5d3e2c24ca",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/ShangYi7/winc-discord-presence-plugin/zip/c57cfcb4ae0a184e2d37de12e472589151c16b5a"
+      },
+      "id": "shangyi7.discord-presence",
+      "kind": "code",
+      "names": {
+        "en-US": "Discord Presence",
+        "zh-CN": "Discord Presence",
+        "zh-Hant": "Discord Presence"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "90a797124eec5315b0c3f53c7ff8d9aca22bf6f11195b7cc74dceaefb9bedec0",
+      "source": {
+        "commit": "c57cfcb4ae0a184e2d37de12e472589151c16b5a",
+        "committedAt": "2026-12-29T22:34:00+08:00",
+        "official": false,
+        "ownerId": "130765315",
+        "path": "plugins/discord-presence",
+        "repositoryId": "1516732961",
+        "url": "https://github.com/ShangYi7/winc-discord-presence-plugin"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "themes"
       ],
       "descriptions": {
@@ -4098,8 +4139,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-29T14:19:46+00:00",
-  "registryCommit": "a80269ee174fb3a51b46d81b1a5c4d9899a3ccd2",
+  "publishedAt": "2026-12-29T17:50:46+00:00",
+  "registryCommit": "15f6e11ca8ef844104cd9c88f9010f4d9e6b490d",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
