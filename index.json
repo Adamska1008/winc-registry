@@ -44,6 +44,45 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "在 Winc 中拖动卡片、安排日期并搜索本地任务。A local task board with drag-and-drop, filters and search."
+      },
+      "detailSha256": "1a1126ee5c3e6f2f5c8b2da7fbed7e2bd0723785503c193f77bcf3c327be2e8f",
+      "download": {
+        "filesSha256": "ae7414437dad6e90dac4361cd50c73c0236b62cf524830eacc13033d12e94401",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/920171519/winc-kanban/zip/603262193119f8aa33af95fd93d14f952a1b3111"
+      },
+      "id": "920171519.kanban",
+      "kind": "code",
+      "names": {
+        "en-US": "个人看板 · Kanban"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "registrationSha256": "fefa0765598b94cfa62dbdd7684915718264f5b01f5484ba8af394cb34c11fc4",
+      "source": {
+        "commit": "603262193119f8aa33af95fd93d14f952a1b3111",
+        "committedAt": "2026-12-29T09:03:11+08:00",
+        "official": false,
+        "ownerId": "50270176",
+        "path": "plugins/kanban",
+        "repositoryId": "1515398814",
+        "url": "https://github.com/920171519/winc-kanban"
+      },
+      "status": "active",
+      "version": "0.3.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "snippets",
         "viewers"
@@ -232,6 +271,39 @@
       "status": "active",
       "version": "0.1.0",
       "winc": ">=0.3.978"
+    },
+    {
+      "descriptions": {
+        "en-US": "Shows Material-style file icons by name and extension in the file tree, tabs and search results.",
+        "zh-CN": "根据文件名和扩展名，在文件树、标签页和搜索结果中显示 Material 风格的文件图标。"
+      },
+      "detailSha256": "e4fcfdcf147384985f28865cf5782ed7fd445cb5805326f13ab96360163dc8ae",
+      "download": {
+        "filesSha256": "ff6b33de4523e06c90db9361d912ddacdb54a7d0932ad7306343305133bfb43f",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/chinring7/winc-material-icon-theme/zip/409327da089bd97ef85883c0c89565b0cbdd2784"
+      },
+      "id": "chinring7.winc-material-icon-theme",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Winc Material Icon Theme",
+        "zh-CN": "Winc Material Icon Theme"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "a700a712094fc13e90af5813a9114385afa5faa21b381cc983573bb98b8cf362",
+      "source": {
+        "commit": "409327da089bd97ef85883c0c89565b0cbdd2784",
+        "committedAt": "2026-12-28T16:21:46+08:00",
+        "official": false,
+        "ownerId": "160372878",
+        "path": "plugins/winc-material-icon-theme",
+        "repositoryId": "1514828620",
+        "url": "https://github.com/chinring7/winc-material-icon-theme"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -536,17 +608,61 @@
     },
     {
       "categories": [
+        "ai"
+      ],
+      "descriptions": {
+        "en-US": "Fast FIM inline code completion with cross-file context.",
+        "zh-CN": "轻量高速的 FIM 行内代码补全插件，支持跨文件上下文。"
+      },
+      "detailSha256": "5a54f749b6a0c1fe1eff9f06633577f121ef500ad125153ea40fbcc203b4aad8",
+      "download": {
+        "filesSha256": "eef61bf9bcfde0844b4706d628d948678ba6933d42e2a38847d453fb9bb86402",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/hyj0824/ghost-tab/zip/23fe513286d108797ed05425a4d3195f9dbf881c"
+      },
+      "id": "hyj0824.ghost-tab",
+      "kind": "code",
+      "names": {
+        "en-US": "GhostTab",
+        "zh-CN": "GhostTab 幽灵补全"
+      },
+      "permissions": [
+        "edit",
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "acca3db21c1db2cd0c115b0fc890990a415c9cd9b492dc26b02a045f5f8d3bd0",
+      "source": {
+        "commit": "23fe513286d108797ed05425a4d3195f9dbf881c",
+        "committedAt": "2026-12-28T09:04:14Z",
+        "official": false,
+        "ownerId": "50772730",
+        "path": "plugins/ghost-tab",
+        "repositoryId": "1513087640",
+        "url": "https://github.com/hyj0824/ghost-tab"
+      },
+      "status": "active",
+      "version": "0.3.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "snippets"
       ],
       "descriptions": {
         "en-US": "Elvish language support: syntax highlighting, snippets, run and compile checks, and the built-in Elvish language server (elvish -lsp)."
       },
-      "detailSha256": "5e6a6535385d57fcb865b3b6ba9ffcd7cb3a500958bae54fbce4b5202ac5e220",
+      "detailSha256": "860001da8608b6c8e8e8d897e388cfebb20b1376ea5a9f1a379de987e574f002",
       "download": {
-        "filesSha256": "74f019783a0726786bc9f404549cd8134ca00c1ef726650b21dba2e060ffdc72",
+        "filesSha256": "bd21bdde1c3ab318223a5c052828a9eccd60f1f45cc0cf9b08c24d0f0df16763",
         "type": "github-archive",
-        "url": "https://codeload.github.com/iandol/winc-elvish/zip/3253cfb4a3353c58930d429a971f628f9c305899"
+        "url": "https://codeload.github.com/iandol/winc-elvish/zip/21091bba9522a30f7b053e0324d2640a1cb57ec9"
       },
       "id": "iandol.elvish",
       "kind": "declarative",
@@ -557,10 +673,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "436c1f9012a2b780d51d7e0460f51dab03501aca157fd770066660cee54ad905",
+      "registrationSha256": "5d5a197c64ee3dfe309f974d8d9aba415dd3985333d09cdcff327927b580d433",
       "source": {
-        "commit": "3253cfb4a3353c58930d429a971f628f9c305899",
-        "committedAt": "2026-12-25T08:00:17+08:00",
+        "commit": "21091bba9522a30f7b053e0324d2640a1cb57ec9",
+        "committedAt": "2026-12-29T18:23:07+08:00",
         "official": false,
         "ownerId": "153905",
         "path": "plugins/elvish",
@@ -568,7 +684,7 @@
         "url": "https://github.com/iandol/winc-elvish"
       },
       "status": "active",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "winc": ">=0.3.978"
     },
     {
@@ -611,6 +727,42 @@
       "status": "active",
       "version": "0.2.5",
       "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
+        "en-US": "Share the current selection or line with Codex and Claude Code when submitting a prompt.",
+        "zh-CN": "向 Codex 或 Claude Code 提问时，自动附上当前选区或光标所在行。"
+      },
+      "detailSha256": "b0b383351ffbceffb77cc25ee1691a9be9def52e786e9c4780bd91f49bbe40a8",
+      "download": {
+        "filesSha256": "7c1cf5c21d377f10439b5c11a4512459184cd13f2a625401d24a62524c76173f",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/cyhndaugust/winc-plugins/zip/59cbe98ca505defcc7109a371a5157b5438b0ca9"
+      },
+      "id": "im7daniel.agent-context",
+      "kind": "code",
+      "names": {
+        "en-US": "Agent Context",
+        "zh-CN": "Agent Context"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "d7fded7b31117f6af0239e66216bcad3904c5e84315a7341f6a066ead53bef14",
+      "source": {
+        "commit": "59cbe98ca505defcc7109a371a5157b5438b0ca9",
+        "committedAt": "2026-12-28T15:10:19+08:00",
+        "official": false,
+        "ownerId": "129363137",
+        "path": "plugins/agent-context",
+        "repositoryId": "1514410645",
+        "url": "https://github.com/cyhndaugust/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.2",
+      "winc": ">=0.4.0"
     },
     {
       "descriptions": {
@@ -682,6 +834,68 @@
       "winc": ">=0.3.1030"
     },
     {
+      "descriptions": {
+        "en-US": "Soothing pastel file icons for Winc (Catppuccin Frappé palette, best for muted dark themes). A declarative port of catppuccin/vscode-icons."
+      },
+      "detailSha256": "bf2d5dcf377526d816e7700994a7a65075191af88157f48e3fb14107e379d0c7",
+      "download": {
+        "filesSha256": "9e1b7779a66ace4a3fc22ca7abe62eef507431a8fe2ff2f4046061dd05b050d9",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/jaw52/winc-catppuccin-icons/zip/931a09d078ddc2da469d4a4a76bbfd2c43e48635"
+      },
+      "id": "jaw52.catppuccin-icons-frappe",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Catppuccin Icons (Frappé)"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "a2eb09caaccb2df04fd2e694588ab996523d39060d94e3509cfd71134340524e",
+      "source": {
+        "commit": "931a09d078ddc2da469d4a4a76bbfd2c43e48635",
+        "committedAt": "2026-12-28T10:51:13+08:00",
+        "official": false,
+        "ownerId": "53564781",
+        "path": "plugins/catppuccin-icons-frappe",
+        "repositoryId": "1514533636",
+        "url": "https://github.com/jaw52/winc-catppuccin-icons"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.1031"
+    },
+    {
+      "descriptions": {
+        "en-US": "Soothing pastel file icons for Winc (Catppuccin Latte palette, best for light themes). A declarative port of catppuccin/vscode-icons."
+      },
+      "detailSha256": "035b6d6e4ce87652b49e3c64c603373847b0d525502f9ad8f12e536029c0495e",
+      "download": {
+        "filesSha256": "211608cb055f66fda66f12bad3a5f92ce1bdb153ba023dc1f312d0a9b3caae6e",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/jaw52/winc-catppuccin-icons/zip/931a09d078ddc2da469d4a4a76bbfd2c43e48635"
+      },
+      "id": "jaw52.catppuccin-icons-latte",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Catppuccin Icons (Latte)"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "83c1513cd0d38fb7ce765c7ddda3aa316a7ad1dac71d85287ed4414f9a9fb248",
+      "source": {
+        "commit": "931a09d078ddc2da469d4a4a76bbfd2c43e48635",
+        "committedAt": "2026-12-28T10:51:13+08:00",
+        "official": false,
+        "ownerId": "53564781",
+        "path": "plugins/catppuccin-icons-latte",
+        "repositoryId": "1514533636",
+        "url": "https://github.com/jaw52/winc-catppuccin-icons"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.1031"
+    },
+    {
       "categories": [
         "themes"
       ],
@@ -748,6 +962,78 @@
       "status": "active",
       "version": "1.0.0",
       "winc": ">=0.3.1031"
+    },
+    {
+      "descriptions": {
+        "en-US": "When the project is hosted on GitHub, open the file page from the file tree and the repository home from the status bar.",
+        "zh-CN": "当项目托管在 GitHub 上时，从文件树打开文件详情页，从状态栏打开仓库主页。"
+      },
+      "detailSha256": "6b33a2bd3d4294e71c78add8525b3efb01ee91ae141c1b0854f32c3f64a55b13",
+      "download": {
+        "filesSha256": "81d69c67d73c52d31c5b3ba63b526baa18f02860f1591fa82f079a42c7867eaa",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/jaywcjlove/winc-open-on-github/zip/14f1d27c5f2f44f2ccdefcbfa311e3dc47b92cf5"
+      },
+      "id": "jaywcjlove.open-on-github",
+      "kind": "code",
+      "names": {
+        "en-US": "Open On GitHub",
+        "zh-CN": "Open On GitHub"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "fc85fd5194c2a21270858d60b3eb978b6a49dfc35eb8bcc95358c3ce9ae61d16",
+      "source": {
+        "commit": "14f1d27c5f2f44f2ccdefcbfa311e3dc47b92cf5",
+        "committedAt": "2026-12-29T13:14:39+08:00",
+        "official": false,
+        "ownerId": "1680273",
+        "path": "plugins/open-on-github",
+        "repositoryId": "1513137654",
+        "url": "https://github.com/jaywcjlove/winc-open-on-github"
+      },
+      "status": "active",
+      "version": "1.3.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "descriptions": {
+        "en-US": "Real-time Linux monitoring for CPU, memory, disk, processes, and network I/O with a zero-dependency interactive terminal dashboard.",
+        "zh-CN": "实时监控 Linux 系统 CPU、内存、磁盘、进程与网络 I/O，提供零依赖终端交互面板。"
+      },
+      "detailSha256": "ccb5cc15df27056c62d38c249d3d02eded2a06191755ce3eb45cf31c9361525f",
+      "download": {
+        "filesSha256": "c575187e04a7b549380a196561b243a171df5d83b081cd3e797d06ea113e87a7",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/jianboy/winc-plugin-monitor/zip/97380f2e596b72f8e4f547e0fdc710d6055e0069"
+      },
+      "id": "jianboy.monitor",
+      "kind": "declarative",
+      "names": {
+        "en-US": "System Monitor",
+        "zh-CN": "系统监控"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "linux"
+      ],
+      "registrationSha256": "78d4b42ccba17070fad3b229b7babf7d7653166379901a0c8f1c5b13fbed2d62",
+      "source": {
+        "commit": "97380f2e596b72f8e4f547e0fdc710d6055e0069",
+        "committedAt": "2026-12-28T21:38:40+08:00",
+        "official": false,
+        "ownerId": "11532015",
+        "path": "plugins/monitor",
+        "repositoryId": "1513830789",
+        "url": "https://github.com/jianboy/winc-plugin-monitor"
+      },
+      "status": "active",
+      "version": "1.1.0",
+      "winc": ">=0.3.539"
     },
     {
       "categories": [
@@ -828,6 +1114,116 @@
       "status": "active",
       "version": "0.1.0",
       "winc": ">=0.3.1030"
+    },
+    {
+      "categories": [
+        "debuggers"
+      ],
+      "descriptions": {
+        "en-US": "Debug Chrome pages in Winc with Chrome DevTools Protocol via js-debug."
+      },
+      "detailSha256": "6d2a897d3627db7e5f16a5f46ca63dcfdf43d409604f522a8cab8c06bd4d9d6c",
+      "download": {
+        "filesSha256": "4d28f9f3c135c5e24aadb02b47c1ad9bcfa49a6702d2bda6e4af13b78dec9dc7",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/kakamatong/winc-chrome-debug/zip/9cb2f50bf15ed49779c2c594bc9de5453ecd8d2a"
+      },
+      "id": "kakamatong.chrome-debug",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Chrome Debug"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "be1d1b40ac50965c9c8817b8517a93b9a7e61022960ca048514e3ffe86e00527",
+      "source": {
+        "commit": "9cb2f50bf15ed49779c2c594bc9de5453ecd8d2a",
+        "committedAt": "2026-12-29T08:42:06+08:00",
+        "official": false,
+        "ownerId": "12620172",
+        "path": "plugins/chrome-debug",
+        "repositoryId": "1514553291",
+        "url": "https://github.com/kakamatong/winc-chrome-debug"
+      },
+      "status": "active",
+      "version": "1.0.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "descriptions": {
+        "en-US": "按 Codex 回合记录文件变化，查看差异、恢复文件或撤销恢复。"
+      },
+      "detailSha256": "6a391aef1546209960024d406de6f02a0ec79a8b8941a9d4822c1a7f58888d5f",
+      "download": {
+        "filesSha256": "ec868578842d1c0abbf007e17c7409e94c9cdd6b29fcbc278b6d8661dc00cb27",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/32cacc732d01c191152059cc87a4b182bc62e0ac"
+      },
+      "id": "karson1992.edit-timeline",
+      "kind": "code",
+      "names": {
+        "en-US": "Edit Timeline for Codex"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "201fb63e0049f8ae17397cebe33254539732770ab4c313e514857076f1453a86",
+      "source": {
+        "commit": "32cacc732d01c191152059cc87a4b182bc62e0ac",
+        "committedAt": "2026-12-29T10:51:22+08:00",
+        "official": false,
+        "ownerId": "278322017",
+        "path": "plugins/timeline",
+        "repositoryId": "1515977981",
+        "url": "https://github.com/qiukangsong1992-sketch/edit-timeline-winc"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "viewers"
+      ],
+      "descriptions": {
+        "en-US": "Preview AVIF, HEIC, HEIF, JPEG XL, PSD, ICNS, TGA, QOI, DDS, EXR, HDR and Netpbm images in zoomable tabs.",
+        "zh-CN": "在可缩放的标签页中预览 AVIF、HEIC、HEIF、JPEG XL、PSD、ICNS、TGA、QOI、DDS、EXR、HDR 和 Netpbm 图片。"
+      },
+      "detailSha256": "4cd2f54aa3e1228c268245243d74fd5b27f1c9c97c05448409b0b6d1e328be0c",
+      "download": {
+        "filesSha256": "9416421ac500d8743f01b494f710ae43df1e3b36858139b529efff2a3684b83b",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/kimbleex/winc-image-preview/zip/a334abcf1a5b563e70606a0f4599c7749119aec1"
+      },
+      "id": "kimbleex.image-preview",
+      "kind": "code",
+      "names": {
+        "en-US": "Image Preview",
+        "zh-CN": "图片预览"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "1f0ea43d9dd32fd18cfe7cb9faff6243bd529c32f720edcf1c62dc5a7159dd58",
+      "source": {
+        "commit": "a334abcf1a5b563e70606a0f4599c7749119aec1",
+        "committedAt": "2026-12-29T10:39:31+08:00",
+        "official": false,
+        "ownerId": "173974903",
+        "path": "plugins/image-preview",
+        "repositoryId": "1514917141",
+        "url": "https://github.com/kimbleex/winc-image-preview"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -1080,6 +1476,48 @@
       "winc": ">=0.4.0"
     },
     {
+      "descriptions": {
+        "en-US": "Switch between projects in a single Winc window. Group related projects and choose the order within each group.",
+        "zh-CN": "在同一个 Winc 窗口中切换多个项目，按需分组，自定义组内顺序。",
+        "zh-TW": "在同一個 Winc 視窗中切換多個專案，自訂分組及組內順序。"
+      },
+      "detailSha256": "d207fca0b75d1676d2b7be1aeb6b6eb785efc397ee8300581bcffeca14f325af",
+      "download": {
+        "filesSha256": "1ef3cf8d991c86eb1228b77af24a7bb6fcf036114454ea6e69aeb515b891e4f6",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/wave52/winc-project-switcher/zip/e7c26b9ac50a327c42c1f8360a755447c06afc06"
+      },
+      "id": "onewindow.project-switcher",
+      "kind": "code",
+      "names": {
+        "en-US": "Project Switcher",
+        "zh-CN": "项目切换器",
+        "zh-TW": "專案切換器"
+      },
+      "permissions": [
+        "file",
+        "process",
+        "projects"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "7ea4fbe4e968961b43bfd1ab550b8e2d261c7646875ab9e5112afc850ba473c9",
+      "source": {
+        "commit": "e7c26b9ac50a327c42c1f8360a755447c06afc06",
+        "committedAt": "2026-12-28T16:16:44+08:00",
+        "official": false,
+        "ownerId": "18577236",
+        "path": "plugins/project-switcher",
+        "repositoryId": "1514814825",
+        "url": "https://github.com/wave52/winc-project-switcher"
+      },
+      "status": "active",
+      "version": "1.4.0",
+      "winc": ">=0.4.0"
+    },
+    {
       "categories": [
         "tools"
       ],
@@ -1116,6 +1554,42 @@
       "status": "active",
       "version": "0.3.0",
       "winc": ">=0.3.601"
+    },
+    {
+      "categories": [
+        "viewers"
+      ],
+      "descriptions": {
+        "en-US": "在编辑区标签页中旋转、平移和缩放本地及 SSH 远程工作区的 OBJ、STL 和 GLB 模型。"
+      },
+      "detailSha256": "2e70a1a7abd1f29113241ea89fb41aee78127f9560d7a5d88ab52c5e5b6b6810",
+      "download": {
+        "filesSha256": "33b28b0c1d99f31013c10d96e659bb39a7c3d448336ae9bacb4eda4fb0e6b847",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/Rehtt/winc-3d/zip/db37ee53fcf0054544ea14ddc72ba4e2518e4d75"
+      },
+      "id": "rehtt.winc-3d",
+      "kind": "code",
+      "names": {
+        "en-US": "Winc 3D"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "03266d8fe2226e555accb2ac876f507263e3a58054d8d6126a25c7c55c7752e8",
+      "source": {
+        "commit": "db37ee53fcf0054544ea14ddc72ba4e2518e4d75",
+        "committedAt": "2026-12-29T01:50:47Z",
+        "official": false,
+        "ownerId": "28680927",
+        "path": "plugins/winc-3d",
+        "repositoryId": "1514571375",
+        "url": "https://github.com/Rehtt/winc-3d"
+      },
+      "status": "active",
+      "version": "0.1.3",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -1159,11 +1633,11 @@
         "en-US": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
         "tr-TR": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır."
       },
-      "detailSha256": "d83ec7dc90b78f3ba45e473315cc6b623d22f1855609090e846307ec3d49ce58",
+      "detailSha256": "8119c0e280da1b41ee2a5c4d7f2a55b0ec6f9c13a7bef1c42ef6d0cf9f29b7ea",
       "download": {
-        "filesSha256": "ec2ad48084e8a9e781942369132fe2a12a6e2d5d1292ea08c2b74f4ed2877d5f",
+        "filesSha256": "5eb52539ce910427e436a2822d3d6e5266de973a08c3a233e65c3c6bfb0bae26",
         "type": "github-archive",
-        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/75d169a3b4628d883b8664515feeb9a738c38553"
+        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/3958162ed37d040bf60dde30df36525f486db1f5"
       },
       "id": "safabey.marpforwinc",
       "kind": "declarative",
@@ -1175,10 +1649,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "d28fa23d2f14ded73879e1d620d4ed009a940d42cde37b3884ad532786134268",
+      "registrationSha256": "d589b588de3bf750396254b0c85d72c005018dc8edde4dc1721c90b1d9c0240e",
       "source": {
-        "commit": "75d169a3b4628d883b8664515feeb9a738c38553",
-        "committedAt": "2026-12-25T15:47:56+03:00",
+        "commit": "3958162ed37d040bf60dde30df36525f486db1f5",
+        "committedAt": "2026-12-28T23:54:45+03:00",
         "official": false,
         "ownerId": "173794567",
         "path": "plugins/MarpForWinc",
@@ -1186,8 +1660,8 @@
         "url": "https://github.com/safabey/safabey-winc-plugins"
       },
       "status": "active",
-      "version": "0.3.0",
-      "winc": ">=0.3.1030"
+      "version": "0.3.3",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -1197,11 +1671,11 @@
         "en-US": "Turkish language support for Winc Editor.",
         "tr-TR": "Winc Editör için Türkçe dil desteği."
       },
-      "detailSha256": "e184837b6192fb7c5cef47fd52b81ff2bb0c361ab7f677c3a6c3802849326340",
+      "detailSha256": "0de5073b9b7b66ee439b0d0c473003023e4c0de4ffbcaa1f4ad2656c17c8d565",
       "download": {
-        "filesSha256": "c69d113465a89de3ad42f83fd540b70f03a08cbf5259defcf02ccb646b917c76",
+        "filesSha256": "7686272eb9222a6da7a51df4386bfcf9c47c414f02cf4736b59b09509db03bf0",
         "type": "github-archive",
-        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/8dba611fa292f1c92b8441b619a55c375c38fc48"
+        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/d60d7504a374e2b6351f44ae5b9057f070e3d326"
       },
       "id": "safabey.turkish-lang-package",
       "kind": "declarative",
@@ -1211,10 +1685,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "a1dd1692c19358ce6443126b41a50ef0b0a6d8beb4262d9b12b0badf6b4100a4",
+      "registrationSha256": "347f5f9ce948342f2271cb18b639d775c7a0bf9073d7b6772702c6b5cfc41557",
       "source": {
-        "commit": "8dba611fa292f1c92b8441b619a55c375c38fc48",
-        "committedAt": "2026-12-21T23:04:31+03:00",
+        "commit": "d60d7504a374e2b6351f44ae5b9057f070e3d326",
+        "committedAt": "2026-12-28T20:24:23+03:00",
         "official": false,
         "ownerId": "173794567",
         "path": "plugins/TurkishLang",
@@ -1222,7 +1696,7 @@
         "url": "https://github.com/safabey/safabey-winc-plugins"
       },
       "status": "active",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "winc": ">=0.3.1030"
     },
     {
@@ -1295,17 +1769,62 @@
     },
     {
       "categories": [
+        "ai",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Send the current selection to the pi prompt in a terminal as @file#Lstart-end.",
+        "zh-CN": "把当前选区以 @文件#L行号 的形式发送到终端中运行的 pi 输入框。"
+      },
+      "detailSha256": "68c22eab7ef92a286677539d0a66ffefa2ecfb2392cff7584d5db02ddbd4d2ca",
+      "download": {
+        "filesSha256": "7bfc52fba12a0b97ffe55da1a176298ef16c93c114f6161fd889845ddcc86f57",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/Veng0923/winc-pi-agent/zip/4ef7dee4b197556fb9d23cf0221be0bed6756682"
+      },
+      "id": "veng0923.pi-mention",
+      "kind": "code",
+      "names": {
+        "en-US": "Pi Selection Mention",
+        "zh-CN": "Pi 选区引用"
+      },
+      "permissions": [
+        "file",
+        "process",
+        "terminals"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "4d8fff160c4a2f0ada4ba6c1aafdb45209dde193f5bee8a2e12480e9d1ff60c7",
+      "source": {
+        "commit": "4ef7dee4b197556fb9d23cf0221be0bed6756682",
+        "committedAt": "2026-12-29T09:05:18+08:00",
+        "official": false,
+        "ownerId": "34118386",
+        "path": "plugins/pi-mention",
+        "repositoryId": "1514697357",
+        "url": "https://github.com/Veng0923/winc-pi-agent"
+      },
+      "status": "active",
+      "version": "0.1.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "ai"
       ],
       "descriptions": {
         "en-US": "Work with coding agents such as Claude Code, Codex, Antigravity and Gemini CLI in a panel beside the editor and review the changes they make.",
         "zh-CN": "在编辑器旁的面板中使用 Claude Code、Codex、Antigravity 和 Gemini CLI 等编程智能体，并审阅它们做出的修改。"
       },
-      "detailSha256": "bbfcf5f493707c484125b2facffeed79ac5e9809a804a12e84b49e4e6206a238",
+      "detailSha256": "0367871bf6737a8ccd6d114df9f4a7d91e98b416488428202fb757ca494ee2fa",
       "download": {
-        "filesSha256": "30082f0a261941a033447f9cc5cb131f95660a03c78772c179974616dad9dda7",
+        "filesSha256": "cae767e2abd1f2feba19ea3b35655ae11bbbe540305d953220f9f13fd260e6f9",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/b9541fe1cd5e187799edf7d77dedb78ad0a8db04"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/44feab1dc9f1e4cc93f992aeadbebf7b52b09b50"
       },
       "id": "winc.agent",
       "kind": "code",
@@ -1320,10 +1839,10 @@
         "terminals"
       ],
       "platforms": [],
-      "registrationSha256": "22071be3b5b78ce28429dbf4bca07c75de032486e633b2d860f39682b1a8023f",
+      "registrationSha256": "d1dc355b228dcafa40232159e40cef2fbee04e1d1ad3db579ed8bba6189e1b7a",
       "source": {
-        "commit": "b9541fe1cd5e187799edf7d77dedb78ad0a8db04",
-        "committedAt": "2026-12-27T19:12:03Z",
+        "commit": "44feab1dc9f1e4cc93f992aeadbebf7b52b09b50",
+        "committedAt": "2026-12-29T04:51:48Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/agent",
@@ -1331,19 +1850,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.1",
+      "version": "1.3.0",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Build, test and run Bazel targets with bazelisk or bazel, with compiler errors in the editor.",
         "zh-CN": "使用 bazelisk 或 bazel 构建、测试并运行 Bazel 目标，并在编辑器中显示编译错误。"
       },
-      "detailSha256": "51edc2329d9e966b11f657d7b4fa493f00873bb8c0edd4656a8cca69bd88e6a4",
+      "detailSha256": "1b5e5940e588eaaa6f206be3878b461ebef8f0c0af3f90ae76b39188aa40bdbb",
       "download": {
-        "filesSha256": "edfcc67f8f6c510662a7286653ba5e45d677a8adf57bff6183172c68d02767e4",
+        "filesSha256": "56ad61cc19dc5fe2fa7773afe36291b1f84cd837a48193dc083f1e0fa14eb1fb",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.bazel",
       "kind": "declarative",
@@ -1355,10 +1877,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "b0a24eff3f91241db27e1708195467a401dc2e87a3246bc6f3c93b3ab39f7fd4",
+      "registrationSha256": "a07b2b9bf34e85daf03b7938e199d4794a51f0bbfd871451ac8b6b8824f39f13",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/bazel",
@@ -1366,7 +1888,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
@@ -1408,15 +1930,19 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages",
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Run JavaScript and TypeScript files with Bun, and run bun test, bun install and package scripts in Bun projects.",
         "zh-CN": "以 Bun 运行 JavaScript 与 TypeScript 文件，并在 Bun 项目中执行 bun test、bun install 与项目脚本。"
       },
-      "detailSha256": "115ea9152e17115dab6d30ba5ba1b4a309d30b5261130ae0ed66938b2a97f6b9",
+      "detailSha256": "9bb7d41bf18d8577fd27f476dea9e5f6c7bfb1e30043a1240e4c014eb68d2889",
       "download": {
-        "filesSha256": "f3151066869ddeafdb0d72ff18111fcb6154bd89e33f0a08512cacce0b63f9d8",
+        "filesSha256": "6f8668a907ce253fea409a5b8737e567a6a5966f530e3df5f1a69e8b7085f8c4",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.bun",
       "kind": "declarative",
@@ -1428,10 +1954,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "e6d79592ce5d04cb8a5a79e94c48e7de596d6ab4ae1895847b4e2ab88156c309",
+      "registrationSha256": "6314c9e8ca461546c67dfeff012df1d558015d654c4347349aeae80e65c12286",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/bun",
@@ -1439,19 +1965,24 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages",
+        "debuggers",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Compile, run, check and debug C and C++ files with GCC or Clang, show compiler errors in the editor, and insert common snippets.",
         "zh-CN": "使用 GCC 或 Clang 编译、运行、检查和调试 C 与 C++ 文件，在编辑器中显示编译错误，并提供常用代码片段。"
       },
-      "detailSha256": "7f7d537d6a97bce3cf04d614d2fdcf657bc6fd839268b7cc256a2837de850482",
+      "detailSha256": "e5f9b00135c555c003fc057ea4aacc0eeb5329196cf7c7f97baaa9e02b4da3c4",
       "download": {
-        "filesSha256": "f67246b82e284a5bb1e48dc7f80b9051f71ddabd073b1f9e269b29e3baee9ecb",
+        "filesSha256": "810df7a0e39d458a8993b5dae94bced69b213b46b54d7f22293765db2492b1d9",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.c-cpp",
       "kind": "declarative",
@@ -1463,10 +1994,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "8c385be4b243cbd5f3ccb37e28992b52c26c240112fe595dbcdf7e5d30c7818a",
+      "registrationSha256": "1205600dbb49b206b9ddf40e9a4b6b566992fce72ea49184f723d3d784c0294e",
       "source": {
-        "commit": "e791885ce444e6ea05783ce8556cc3d7008e9e1e",
-        "committedAt": "2026-12-26T12:14:17Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/c-cpp",
@@ -1474,19 +2005,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Configure, build, test, install and run CMake projects, with compiler errors in the editor.",
         "zh-CN": "配置、构建、测试、安装并运行 CMake 项目，并在编辑器中显示编译错误。"
       },
-      "detailSha256": "96be0ef5f94b477162e1d304cfa3eacfedb8f891f7f81e3c14991f44130a1923",
+      "detailSha256": "4e331a348c1a9e1afd5714278badde581f5ecfc16068091a60a44097a35e0a55",
       "download": {
-        "filesSha256": "12e0c7b0deb290627fa59a8c36d32b5d98a728386ba4daf3de05a1fc4895edda",
+        "filesSha256": "ed2f42c042543eae26513eaa60a5d27e528d23145510842806b13b2880e4dea7",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/36f1775bc069a4c832bc5df2f4ec3abd98965ae6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.cmake",
       "kind": "declarative",
@@ -1498,10 +2032,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "f7ce951103ab80db4b082c9f74ce6f5b7b0e1573502bf7722dcfd4349874d9ff",
+      "registrationSha256": "c9ca162abf3086d5d7b48e9df2cbb090addff135e3f076a8235d8343a198624c",
       "source": {
-        "commit": "36f1775bc069a4c832bc5df2f4ec3abd98965ae6",
-        "committedAt": "2026-12-27T22:13:39+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/cmake",
@@ -1509,19 +2043,23 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.3.539"
     },
     {
+      "categories": [
+        "languages",
+        "formatters"
+      ],
       "descriptions": {
         "en-US": "Run Dart files, test, analyze and format Dart packages, and run, test and build Flutter apps.",
         "zh-CN": "运行 Dart 文件，测试、分析与格式化 Dart 包，并运行、测试与构建 Flutter 应用。"
       },
-      "detailSha256": "5d72bf33bd25b5cfbe40be39f6d92c9d3306032d852e2b250ca8040768c21b3f",
+      "detailSha256": "b438930daa1201a59112f3194fea9aa92308da1da6794023f24c88a235360722",
       "download": {
-        "filesSha256": "9871a137e4536d41f8da42a546e0e94052f1dd567f3f94710bf649220de9f27d",
+        "filesSha256": "bb46551a61226fdde348a682cc498368a478b1d8904434215adffbe43e26cb50",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.dart",
       "kind": "declarative",
@@ -1533,10 +2071,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "c24e383521c9e8cc09105fa66c10a994207e97f59c633d0979b6158806010d7d",
+      "registrationSha256": "622d7fb378a45ee6b07ff1e7f5b2e1a50fc5c3f4648f977d42ae34eff141f0ab",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/dart",
@@ -1544,7 +2082,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.2.713"
     },
     {
@@ -1629,15 +2167,19 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages",
+        "formatters"
+      ],
       "descriptions": {
         "en-US": "Run JavaScript and TypeScript files with Deno, and run deno test, tasks, check, lint and fmt in Deno projects.",
         "zh-CN": "以 Deno 运行 JavaScript 与 TypeScript 文件，并在 Deno 项目中执行 deno test、任务、check、lint 与 fmt。"
       },
-      "detailSha256": "eb778d8b8e4e6907445e9c1b04ae3d7356939a639559d384c045bbe80be5d7c2",
+      "detailSha256": "066cfd984ed148861ccd8605afd149f0b3be28ccec860a8c3cbd86a8122fac78",
       "download": {
-        "filesSha256": "15148dc1b1155f20054ae2a748ec04eb593a00aaa6ec70960fb8235529c2d56c",
+        "filesSha256": "e6c34df829f4e827395f1645572d866705becc3fc1931fde41e97eef7531281c",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.deno",
       "kind": "declarative",
@@ -1649,10 +2191,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "659a25b85d4dea1ba80b921918b5133111c57c7906eb282833f320e4031360d5",
+      "registrationSha256": "ef1a163d1156308e628989d47583a18cc7430b03f9b9a51b5b4b117571d4bb44",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/deno",
@@ -1660,19 +2202,23 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "tools",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Build, check and run Docker images, manage Docker Compose services and containers, with Dockerfile and Compose snippets. Uses the docker command.",
         "zh-CN": "构建、检查与运行 Docker 镜像，管理 Docker Compose 服务与容器，并提供 Dockerfile 与 Compose 代码片段。使用 docker 命令。"
       },
-      "detailSha256": "2fd204ea127a561a6ae84eee5a0406ee21f40cfd206ce63adf5a2403def8352e",
+      "detailSha256": "d456e324e69944098f0b38bd55fe2b67946ddb7214b284bc2ba70a076cfcdd29",
       "download": {
-        "filesSha256": "55d4435d8b8ef84263b3e3e010cb4dab48a89cd068c6cda77fee8dbae46f7f05",
+        "filesSha256": "c8d8f646f4ae00106c1957dfe444447e4c623b33ec096d427050230a1df2f391",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/728e17134d6362f3502dc0c4cdf1b23673aeb869"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.docker",
       "kind": "declarative",
@@ -1684,10 +2230,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "862df71c5725b30405cb1755964f02bb800e2d2dd450bf3b85a63f1d3bfce60b",
+      "registrationSha256": "3bc5d63e9920b9764cd23db9c3780c7c1bf49cc8c33859237a337f57efa26f58",
       "source": {
-        "commit": "728e17134d6362f3502dc0c4cdf1b23673aeb869",
-        "committedAt": "2026-12-20T22:05:52Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/docker",
@@ -1695,19 +2241,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run, build, test, publish and watch C#, F# and Visual Basic projects with the dotnet command, and run single C# files and F# scripts.",
         "zh-CN": "使用 dotnet 命令运行、构建、测试、发布与监视 C#、F# 和 Visual Basic 项目，并运行单个 C# 文件与 F# 脚本。"
       },
-      "detailSha256": "c54c9f6ae5fd9d95483adb4f7cd88c95d0e3a5465e0194107f5dfaf02500bf03",
+      "detailSha256": "465e2d555d356898d17257119ac819dd4acab126f1c596cc3d8832ff10aea391",
       "download": {
-        "filesSha256": "c023da7f8b2add88d21a81c5cf47627a0ba5adf3da29d3f6d275bf23e8291b37",
+        "filesSha256": "f1145a3d9e7342ffb61e36d1392abccf4ad50c676c0b1895da71e039e8568d16",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.dotnet",
       "kind": "declarative",
@@ -1719,10 +2268,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "c71920c61ed6c44f131924647fc95ebea634e8a4a59a413b7fa7d301ead06804",
+      "registrationSha256": "a301b56f0bbfd04cf46888f21ab341b986279cf792672eb36dbb2a97620659e4",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/dotnet",
@@ -1730,19 +2279,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "winc": ">=0.3.539"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run Elixir scripts, and compile, test and run Mix projects, including the Phoenix server.",
         "zh-CN": "运行 Elixir 脚本，以及编译、测试和运行 Mix 项目，包括启动 Phoenix 服务器。"
       },
-      "detailSha256": "b45a3fba72af78f2a8396f68ed132bffaf558109526dc684059bb518eb653d21",
+      "detailSha256": "534a65beaafc53ba49061e645b20e5a9f7008663225bd0d9cb85194bd2cb4037",
       "download": {
-        "filesSha256": "c092873195c614a4878a36d9c6af2a8f54d28ee0fd072399619b7edae2db20fc",
+        "filesSha256": "d6f3b80486f94f596c5d92ea697433eea6acbe66c31b3f1773b14d3aeafb64e8",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.elixir",
       "kind": "declarative",
@@ -1754,10 +2306,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "d6c2d40251857bd19983693aa39962cc4af4fe12bd4f4ed31d87bccc70d23364",
+      "registrationSha256": "9d088ac747e11fabec4c80a6f91dacca309ddf61c136e4d8431f82a7faf5528f",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/elixir",
@@ -1765,19 +2317,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run Erlang scripts with escript, and compile, test and open a shell in rebar3 projects.",
         "zh-CN": "使用 escript 运行 Erlang 脚本，并在 rebar3 项目中编译、测试与打开交互式环境。"
       },
-      "detailSha256": "16e30ff4302e31e335d09c0656cd0dada4b2d725cfa5ba1e2e4ca909655104c8",
+      "detailSha256": "d998502ecf9b98288e8699062ecf37e9cd5ea2f8cb25cd9361de0c0f006d6e7d",
       "download": {
-        "filesSha256": "ba011b8a67beac456c3ca21f8c97ac48a0052593b120de4258ae08d4ec042deb",
+        "filesSha256": "e8c0a4e50f76ebf4f2cb7c4067659bba1a652b98eb5a9e134f57bde467ebfee2",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.erlang",
       "kind": "declarative",
@@ -1789,10 +2344,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "5616c092bbb0c43efd54f3516adc0cd35b11e359a5e19ea580bf59bcdea7eaee",
+      "registrationSha256": "f220788fdbda2733c7407a0cffc116bf6a6e0e73c9447cf65dde6a18b9fabd5d",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/erlang",
@@ -1800,19 +2355,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Compile and run Fortran files with gfortran, show compiler errors in the editor, and build, run and test fpm projects.",
         "zh-CN": "使用 gfortran 编译并运行 Fortran 文件，在编辑器中显示编译错误，并构建、运行与测试 fpm 项目。"
       },
-      "detailSha256": "f9d0a3b6588c41f6b5362e02a34205daa5e93b47530dd27a43ea2e7b6668d88d",
+      "detailSha256": "b3e6fcec0ce5434195e0191061560fbafd9da0ac3d2192d8c7ed82821e30f5e0",
       "download": {
-        "filesSha256": "1dce9d59c90d4d29e6c24733d575b08e9e354ed137019912e789c50d017f7eb4",
+        "filesSha256": "c720d8fee1c8770d31d9fab02fdfdd9e1d1362143dc67fb42cf50dc402bf1eb1",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.fortran",
       "kind": "declarative",
@@ -1824,10 +2382,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "f2f8d85c29ca99ec47716ea3f53ad74192004041734f568cff8f287f94c5dff8",
+      "registrationSha256": "d4a3323c0bbe486ef9c9e39c1d1c8266a68dd223962c47ae99b75f5637879e23",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/fortran",
@@ -1835,19 +2393,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.3.539"
     },
     {
+      "categories": [
+        "source-control"
+      ],
       "descriptions": {
         "en-US": "Publish projects to GitHub, clone your repositories, open repositories, files, blame, commits, pull requests, issues, actions and releases in the browser, copy permalinks, check out pull requests and create gists. Uses git and curl, and the GitHub CLI when it is installed.",
         "zh-CN": "将项目发布到 GitHub，克隆您的仓库，在浏览器中打开仓库、文件、Blame、提交、拉取请求、议题、Actions 和发行版，复制永久链接，检出拉取请求，以及创建 Gist。使用 git 和 curl，已安装 GitHub CLI 时也会使用它。"
       },
-      "detailSha256": "9af2c301ae6429319dd0e5b65ee1f7602d1ae748ff7a82e0da4fcc553c9ea303",
+      "detailSha256": "ba261de3d316a3b2c115607e283c26b41f26a74ec4d9b74e21f4d0f9f05c272a",
       "download": {
-        "filesSha256": "e42f05b7a20449a3234dee8b90ae8dbd8804e89c7cfc21b2cc20527360644ad3",
+        "filesSha256": "a445398b18ea5ef847580f2af7be6c4b96aa87756da47c9dcf2f1644f9261d90",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.github",
       "kind": "declarative",
@@ -1859,10 +2420,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "d8b211be2b39250b9c75143c48d0ce77ff4c7b2cca6e485f24fc7a999db8b78f",
+      "registrationSha256": "ec847ec6309e2d4899496f0650fb1ca6106368a6c0a928b53f12c4dd0d04d353",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/github",
@@ -1870,19 +2431,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "winc": ">=0.2.720"
     },
     {
+      "categories": [
+        "source-control"
+      ],
       "descriptions": {
         "en-US": "Publish projects to GitLab.com or a self-managed GitLab, clone your projects, open projects, files, blame, commits, merge requests, issues, pipelines and releases in the browser, copy permalinks, check out merge requests and create snippets. Uses git and curl, and the GitLab CLI when it is installed.",
         "zh-CN": "将项目发布到 GitLab.com 或自托管的 GitLab，克隆您的项目，在浏览器中打开项目、文件、Blame、提交、合并请求、议题、流水线和发布，复制永久链接，检出合并请求，以及创建代码片段。使用 git 和 curl，已安装 GitLab CLI 时也会使用它。"
       },
-      "detailSha256": "43c7e5a75ad6ca1a449713452b82c8f2c246ae36f7c691eefe4d4d86169e81ba",
+      "detailSha256": "57e4c4572646b208250bd97b5b6409129d95168675d005cb833eb8cffe005b9b",
       "download": {
-        "filesSha256": "fca9b5732b570334439b2534d7974fbcfb6fd0b82b7f02f515f209ce7ffcb231",
+        "filesSha256": "0e8aaf0302f86372b1adc3ab1b4fc64f7d9152099f02bc8e91cbf4140cd5aaab",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.gitlab",
       "kind": "declarative",
@@ -1894,10 +2458,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "c05e9d9e1a46d1ab697925f921b9ed93eaada0dde3f98aca9f52c29132679a32",
+      "registrationSha256": "bfeb08005284ad8f88e569e7d97fa0687c4a13706df53b2342f97b964ee9843f",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/gitlab",
@@ -1905,19 +2469,24 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "winc": ">=0.2.720"
     },
     {
+      "categories": [
+        "languages",
+        "debuggers",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Run, test, build, vet and format Go code with the go command, show problems in the editor, and insert common snippets.",
         "zh-CN": "使用 go 命令运行、测试、构建、检查与格式化 Go 代码，在编辑器中显示问题，并提供常用代码片段。"
       },
-      "detailSha256": "3e56b05fcc61724f6ac2ac990090a0bd4a2bdd8999f49fbc5f1dde26ef9be1ff",
+      "detailSha256": "7f2171a68b9f27e65e1168f6eba592efbea1296f9d45f81e0aaa11976d9ef1ab",
       "download": {
-        "filesSha256": "e9baaeb86fa63c1a9465848364f5e19f7bac5b8e478b603cc0af6160f4466afd",
+        "filesSha256": "e030d20fd4baa4877d52f1b35e079177ec70be23283129dc5cb40502077b49ed",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.go",
       "kind": "declarative",
@@ -1929,10 +2498,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "2fd1b1e14446686af3c8bf3fb21ec7fbcec1dcd6d40bd9b211221f23f1738202",
+      "registrationSha256": "8e5dd6192b710e5da33d4737ee1b0b9bd94d1b7733a395189693e3833d52823d",
       "source": {
-        "commit": "e791885ce444e6ea05783ce8556cc3d7008e9e1e",
-        "committedAt": "2026-12-26T12:14:17Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/go",
@@ -1940,19 +2509,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Build, test and run Gradle projects with the Gradle Wrapper or gradle.",
         "zh-CN": "以 Gradle Wrapper 或 gradle 构建、测试与运行 Gradle 项目。"
       },
-      "detailSha256": "deee9392fa8720afef1dc9d1d67939229d16d264ca21d5404110a1c3350e26e9",
+      "detailSha256": "bc427a67118d0d0424e3e3e95b71d28ea1d1c52d8d65ce5e4da70e23c53ffb5c",
       "download": {
-        "filesSha256": "ba6e45eb15177b8bda38ba7dabfcd0ecfedc9b6d4f0e0d8fc679909dae0d116a",
+        "filesSha256": "cc4815839180effe3a91cc2f59775aef1f4c0ae1f45385c28ab8db3bcb5d327f",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.gradle",
       "kind": "declarative",
@@ -1964,10 +2536,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "739b61f9d1859ffcc787dfe6334e5b27248454d5b6c1b6ca2e09c22ec9f4cd4a",
+      "registrationSha256": "6a9685f1e3ad80a41a40bd13b3c4d89c6b017ef551b8b3caa98fdc6f6b168081",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/gradle",
@@ -1975,19 +2547,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run Haskell files with runghc, and build, run and test Cabal and Stack projects.",
         "zh-CN": "使用 runghc 运行 Haskell 文件，以及构建、运行和测试 Cabal 与 Stack 项目。"
       },
-      "detailSha256": "bf89bfc91f7e023dcfb0dd0470d37f75237efba38e94b0dbd10db9eeff772711",
+      "detailSha256": "3260578f00467b04a20f63c303e1e2d77513be48760e4f37d6d52badb0a5d327",
       "download": {
-        "filesSha256": "3f98c203ca05b42fcf912caccede66d3f6a792ef8dff3ec75fc0a39c0d5a3576",
+        "filesSha256": "b94949c0bbf637dcc9e6a4ac1c56ff24128e31adcb77c02db6514cea8d515153",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.haskell",
       "kind": "declarative",
@@ -1999,10 +2574,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "64fec3b3962bd7f80d4ce72e732ee903aee38537dc708303d1ba23539766d06b",
+      "registrationSha256": "f18c5095ff2be0620cd1cb4089ff5238da019200b5595029e5867fd05ce9262d",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/haskell",
@@ -2010,7 +2585,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
@@ -2060,11 +2635,11 @@
         "en-US": "Edit and run Jupyter notebooks in Winc.",
         "zh-CN": "在 Winc 中编辑和运行 Jupyter 笔记本。"
       },
-      "detailSha256": "f79526f01587ad1349e46f685e332464e1e450f7bcf482891552089becd34e93",
+      "detailSha256": "333e97fd24a017275b0d8b1ebde5820edd5a8f7d34623c48d16a90505ff5df0c",
       "download": {
-        "filesSha256": "e4736a81b836b12c4add6e278e177c25c862624119c6c6baaea5a957121087ca",
+        "filesSha256": "5aa395e3a7ca11a9f02805dd25323ea18e09ab268bcca2fe3d84b82c87cddfe5",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/11f08f8c2f9bd656d0cba34c9961101caa90f512"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/44feab1dc9f1e4cc93f992aeadbebf7b52b09b50"
       },
       "id": "winc.ipynb",
       "kind": "code",
@@ -2077,10 +2652,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "161d547640b096cad74cc29e8a5f5970e61e3ecb03c0fa57cab12962e0593eaf",
+      "registrationSha256": "203f1fa6471465cf7dd719b7780d2a973f06a549ad0d0a65623714e523bf3d32",
       "source": {
-        "commit": "11f08f8c2f9bd656d0cba34c9961101caa90f512",
-        "committedAt": "2026-12-27T23:56:42Z",
+        "commit": "44feab1dc9f1e4cc93f992aeadbebf7b52b09b50",
+        "committedAt": "2026-12-29T04:51:48Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/ipynb",
@@ -2088,19 +2663,23 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Run Java source files with the java launcher, check them with javac, try code in JShell, and insert common snippets.",
         "zh-CN": "以 java 启动器运行 Java 源文件，以 javac 检查源文件，在 JShell 中试运行代码，并提供常用代码片段。"
       },
-      "detailSha256": "4df1da68c11539082fa10853e5f2f678238dbdd49e606a9936411c8750858384",
+      "detailSha256": "0242cee5a0823801880b08d6903479d7344015c4f8c9ca606af243fe78111024",
       "download": {
-        "filesSha256": "96504d8b01d4643b95ca8afde9c58947c732d16975cccc198035cc2ade8fe749",
+        "filesSha256": "b5d5f88586da2daae630946d607202d0df672e59807be9fb077737e4b12041fb",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.java",
       "kind": "declarative",
@@ -2112,10 +2691,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "5bf9cc82813f92bebd633e8552493fe7af72e606911e12ff1ebea8882e2486d2",
+      "registrationSha256": "5d445bac312238795b01bca8d99c1c0c0694bacb70af7aedad6c779888499dbb",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/java",
@@ -2123,19 +2702,24 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages",
+        "debuggers",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Run JavaScript and TypeScript files and tests with Node.js, Vitest or Jest, run package scripts with npm, pnpm, Yarn or Bun chosen from the lockfile, type check with tsc, lint with ESLint, format with Prettier, and insert common snippets.",
         "zh-CN": "以 Node.js、Vitest 或 Jest 运行 JavaScript 与 TypeScript 文件及测试，按锁文件选用 npm、pnpm、Yarn 或 Bun 运行项目脚本，以 tsc 进行类型检查，以 ESLint 进行代码检查，以 Prettier 格式化，并提供常用代码片段。"
       },
-      "detailSha256": "038bda506dc2126080d6d308b8cb356ec38b66cd9cd0d48f776090b265c7a083",
+      "detailSha256": "7f5cec5a795e8d7bb2b88600e9f7590b948b1e4652b3c87667fa418654754dee",
       "download": {
-        "filesSha256": "a9cff45ac2b9bbcd7117eccc9c8671d121a307836e284dc0a506a2801945c679",
+        "filesSha256": "d9eeecb2778ed37e36173ad5067e25cd911c81ce0acac2c97fc00ab1562ad361",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.javascript",
       "kind": "declarative",
@@ -2147,10 +2731,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "8dc130f770e434b9d6ff791df5952543770d52f1d49c2747d9cff8eccbc23132",
+      "registrationSha256": "8e81a17c67b70bddda0909ccaef0ae33edc60d615534058c767377a812e902a7",
       "source": {
-        "commit": "e791885ce444e6ea05783ce8556cc3d7008e9e1e",
-        "committedAt": "2026-12-26T12:14:17Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/javascript",
@@ -2158,19 +2742,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run Julia files and projects, instantiate project environments and run package tests.",
         "zh-CN": "运行 Julia 文件与项目，实例化项目环境并运行包的测试。"
       },
-      "detailSha256": "4f6fb414dde759d7a3e032f05f9fa4084073df46d396a01bf974f1fd4077e410",
+      "detailSha256": "d0c3d207fbb22f6d13bb57e3641a571cd283133ac1603b445729c97a5cd3e4a7",
       "download": {
-        "filesSha256": "7ecaa94c9a0a13158d1f615cd788f673037eae8ceb88224b3f189b97512482db",
+        "filesSha256": "8d62291fc7e5f739d4cb6c7b0ae56b64f9a67e74f433e62b29e44a7a3831fa1e",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.julia",
       "kind": "declarative",
@@ -2182,10 +2769,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "f3fb2de97df9fba45aca8e51d5860a9e9d18a5cb1724d33666d37f2705515946",
+      "registrationSha256": "6ef10258e588ff406728ab66e9a67381b7f4eef192655dc60b6236e3705d8339",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/julia",
@@ -2193,19 +2780,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Compile and run single Kotlin files and run Kotlin scripts with kotlinc.",
         "zh-CN": "使用 kotlinc 编译并运行单个 Kotlin 文件，以及运行 Kotlin 脚本。"
       },
-      "detailSha256": "baf80f9441185204b8e49cd7320cb4db4ca3fc8ad598216d45c4be658ea48f87",
+      "detailSha256": "bab74b4c62bffc5915d496ee0ed1c5af54462883d759ad09cd6683298222be60",
       "download": {
-        "filesSha256": "35db757a5b00b19d3e6ca8abeeeb4cf28dcdf06af503d1a7067723bb0ac1a961",
+        "filesSha256": "8df1970b2696f1c1f5b676760ce7b3a761e512cf797e8036a2b7b8dfcb737c7d",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.kotlin",
       "kind": "declarative",
@@ -2217,10 +2807,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "b716bd4c65cc60f5738a90624352cd7c876dab3cad456d05ba40369d32ff875f",
+      "registrationSha256": "b47c19b61d97e07e0f492399d8cdfc64d43ec1ff0153fc17c4335b4c01c921dc",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/kotlin",
@@ -2228,19 +2818,23 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "tools",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Apply, diff and delete Kubernetes manifests, list pods, follow logs, watch rollouts, forward ports and switch contexts and namespaces with kubectl, with snippets for common manifests.",
         "zh-CN": "使用 kubectl 应用、比较与删除 Kubernetes 清单，列出 Pod，持续查看日志，跟踪发布进度，转发端口，以及切换上下文与命名空间，并提供常用清单的代码片段。"
       },
-      "detailSha256": "b0229203b2bc10e9d60217744079d1e6d5bbd01c501acc8e20c93d3d953964d1",
+      "detailSha256": "8fad7ed2d47edfc7efdb3b0ae63f60d21c9d2e54481333a8c2859cfc05d7f7db",
       "download": {
-        "filesSha256": "8be5be64a5c065e9a67302a33d632a7ccfdf2b933046fdac505d02d965465292",
+        "filesSha256": "b877ce2835b7b4cf10f021aea5a687cd041921b2775eb23fd5fb2b25f44673ca",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/728e17134d6362f3502dc0c4cdf1b23673aeb869"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.kubernetes",
       "kind": "declarative",
@@ -2252,10 +2846,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "cece9d85bf130c2c92a1a8de131844596a8888302581c9f4b1fd0a45d26be69e",
+      "registrationSha256": "eafb872382b5c1a06dc55fc50250b6a4ecf869296c63289b3e05143c92b00045",
       "source": {
-        "commit": "728e17134d6362f3502dc0c4cdf1b23673aeb869",
-        "committedAt": "2026-12-20T22:05:52Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/kubernetes",
@@ -2263,19 +2857,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Build LaTeX documents to PDF with latexmk, rebuild them on every save, and clean auxiliary files.",
         "zh-CN": "使用 latexmk 将 LaTeX 文档编译为 PDF，在每次保存后重新编译，以及清理辅助文件。"
       },
-      "detailSha256": "ef436ef885c1cdf28dd714c50679abcdbe83cdb2cee11726213417e459b58bc4",
+      "detailSha256": "19fa878d26a77267aec11e4cf30431e578c9bd32753c1cc6f28daac208371a67",
       "download": {
-        "filesSha256": "9d3d8d5fd238e44c8d2ea2155ebea50aaddef3daf42854860fd20d8cb5806dff",
+        "filesSha256": "2dc6a1f0c43cb2eca7e268f37baebe4c3828fb01139d96cedcea72e5609dc8fc",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.latex",
       "kind": "declarative",
@@ -2287,10 +2884,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "b7d444c3b78e42b2d23267efdc83da71a079956367032746a0e932c050246292",
+      "registrationSha256": "fdfb5ca0275736494f1ca94c97df752cbced0947671b01daa333e944016bbcd5",
       "source": {
-        "commit": "e791885ce444e6ea05783ce8556cc3d7008e9e1e",
-        "committedAt": "2026-12-26T12:14:17Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/latex",
@@ -2298,19 +2895,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run Lua files with Lua or LuaJIT, and build rocks with LuaRocks.",
         "zh-CN": "使用 Lua 或 LuaJIT 运行 Lua 文件，并使用 LuaRocks 构建 rock。"
       },
-      "detailSha256": "be960879fbbda410f2d7c5f16ce30b416099309dac7d922d7ce7f371c83aa20f",
+      "detailSha256": "37f0d8daaf999cf78c3a1961498c5607f43401eb42bc28d17c6b68b198c2a81b",
       "download": {
-        "filesSha256": "2a5667fa6a0cad07d3d683e964f28c8db77f9b442385fdf8f7786d883dbf89ce",
+        "filesSha256": "4f7a10da3b279cedea82e77ebad17e4c6e2485bbf984df19b67cbc1ce0a433ab",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.lua",
       "kind": "declarative",
@@ -2322,10 +2922,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "daaf5e5f9e09ef3511a6c3ab2655fd4738c72f1a2df8f1f76c4304b5c6d24dad",
+      "registrationSha256": "4bf706821a4482349fcff8d36fc9543ba84ba6b9db10bb358dc9821748e54f84",
       "source": {
-        "commit": "e791885ce444e6ea05783ce8556cc3d7008e9e1e",
-        "committedAt": "2026-12-26T12:14:17Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/lua",
@@ -2333,19 +2933,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Build, clean and test Makefile projects with make, with compiler errors in the editor.",
         "zh-CN": "使用 make 构建、清理并测试 Makefile 项目，并在编辑器中显示编译错误。"
       },
-      "detailSha256": "58e86c9c1f1b515a135b57b032fad2b23208fcad83999d8b813f1b84c2f135ae",
+      "detailSha256": "c32ed0668c6198d9570c4d06666fdb9f738ef5c86bf9ee46c098a185e56a47e8",
       "download": {
-        "filesSha256": "71243d6b23b7d3c258773de1925224ed2a5125e4964d5689a2d11bf31772c084",
+        "filesSha256": "7bb7bf162fedeefc894e373072e7afbd1ad9bb6eefcd4ada9c9c6c5a1eaf5691",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.make",
       "kind": "declarative",
@@ -2357,10 +2960,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "3e12d1aa780e2a113d4c52d61d663d450de1a92f844a27f15338e1f4be533992",
+      "registrationSha256": "039db92455595e205c629f54da9f398a829a1bf5cacdf7901c7ad6db9cbaa5af",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/make",
@@ -2368,19 +2971,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Export Markdown files to HTML, PDF and Word with pandoc.",
         "zh-CN": "使用 pandoc 将 Markdown 文件导出为 HTML、PDF 和 Word 文档。"
       },
-      "detailSha256": "40868dc586b05fda27b1463b07fa777eb217248183664829c443d89c276b067d",
+      "detailSha256": "6f046ea95a3907a4ce28e49f1ce7a5e84dcd3c6f34547c1b1e11b35ef9e3ef1d",
       "download": {
-        "filesSha256": "0891aab3412cd2377fc3feb3a80d88726614cb6161d00894b3dfbb6aa37af452",
+        "filesSha256": "47bf44cd766bd4ca80344d6da741897c750929a482c1ed24d636c177e8c40ec7",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.markdown-export",
       "kind": "declarative",
@@ -2392,10 +2998,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "2cc39700ec7b9fb9f8e641e833ce2ccfd8264d4544e361372338bc03505cfa47",
+      "registrationSha256": "0d4d4e0bff1bde7913c5c4ad14b2a84c91da234c53636212ab0e6dc61f181ea4",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/markdown-export",
@@ -2403,19 +3009,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Build, test and package Maven projects with the Maven Wrapper or mvn.",
         "zh-CN": "以 Maven Wrapper 或 mvn 构建、测试与打包 Maven 项目。"
       },
-      "detailSha256": "99d21e4f858ff6483c09080cb5d02e8681a67e4aced82cf84d48b1221d20e365",
+      "detailSha256": "438460bbfbc012f967b5d0438a1bce23016602c60def9851bfbc931b5c32ab59",
       "download": {
-        "filesSha256": "ed385e67cbd2f21d5aa987d2a03203ba0abeeae559074ac26406ca69a286847b",
+        "filesSha256": "5aef7cc5bcffe11242ab9a606ca8d5f3285dc17863ea760180928f0d3a822aa5",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/bd4425692089cc7782025b64fee22be50e4ecf4e"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.maven",
       "kind": "declarative",
@@ -2427,10 +3036,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "07b72536d269b641308cf647c2284c1c5af16e9ec2b23c37c6cbf4642401be6c",
+      "registrationSha256": "4354576cd21454346648f006ea4b2ece24b4e54e9a81cf55ccda3461dfda8453",
       "source": {
-        "commit": "bd4425692089cc7782025b64fee22be50e4ecf4e",
-        "committedAt": "2026-12-21T16:41:20Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/maven",
@@ -2438,19 +3047,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.3.539"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Set up, compile and test Meson projects, and list their targets, with compiler errors in the editor.",
         "zh-CN": "配置、编译并测试 Meson 项目，列出项目的目标，并在编辑器中显示编译错误。"
       },
-      "detailSha256": "393dafa65c887a2cbd6192177c2c3cdd8ca283a15b34742acc918b2fa20b93e0",
+      "detailSha256": "6865b89b89ff3093161c69491b5cbfe4bb8cbd8d151a45152f414e92274de76f",
       "download": {
-        "filesSha256": "2b4a3eed898c573252699660ef0c9a6f346aac5b156c12d72ddfe18a00371281",
+        "filesSha256": "ede113a60d5b1b8c8ff86619fe010d1a1591b5b92725604de365b3ae6e93aa61",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.meson",
       "kind": "declarative",
@@ -2462,10 +3074,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "10ca5ee87228becd13a2a8e69daf610e292b9cbf8fd3fec907d6842f5ca2f718",
+      "registrationSha256": "13cb75585aed0bb174b632efa7f2762ff9e49e4bc9f1fbd0d4cd544c08db4903",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/meson",
@@ -2473,19 +3085,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Compile C and C++ files with mpicc or mpicxx and run them on several processes with mpirun or mpiexec.",
         "zh-CN": "以 mpicc 或 mpicxx 编译 C 与 C++ 文件，并以 mpirun 或 mpiexec 在多个进程上运行。"
       },
-      "detailSha256": "19872215cc61ddbe3739c65899aaf884f70ff800c6400c6bda0d4ce48995d8be",
+      "detailSha256": "29f007b37e62dc45a5418749c418966060ab2cd54aa927ae5a16c4648e7904df",
       "download": {
-        "filesSha256": "d549644e942af2186b1671004081d3b806f6bf7b38cd147020fa1d70f1dde665",
+        "filesSha256": "0885c8d4c88def5f71ee5a0c31241da0b5d91cca9df211687129d646d6ce7de5",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.mpi",
       "kind": "declarative",
@@ -2497,10 +3112,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "2b4f57a2348b46a8ed17860f7f28329562478a0aa92f4bd7f32839a136c6c07a",
+      "registrationSha256": "2fb13c790d391792cae2eca5bf769e7506e4edbdf3fc2520074d23e1880c3edf",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/mpi",
@@ -2508,19 +3123,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Compile and run Nim files, and build and test nimble packages.",
         "zh-CN": "编译并运行 Nim 文件，并构建与测试 nimble 包。"
       },
-      "detailSha256": "47d70cde280b521120da79c5abb9b8125d9557bd99b2e44b0c66e6ef6f2b4fb7",
+      "detailSha256": "cb8e6aec3cf923e7c9d004eb6bc5311bc9ce3f3a4c6c9d6d7dd0f1efb4dc0b7f",
       "download": {
-        "filesSha256": "39a2d4ff279803648a8e74889b9a57c78f242a38741d63270ee252e4107e3165",
+        "filesSha256": "50d624e89aaa992ace38cf3f04b8a7c86e64c86d40535d2d4b68e3af83770f6b",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.nim",
       "kind": "declarative",
@@ -2532,10 +3150,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "30e5a37a87f17b00c0a9db66d1ff5b2a3f571874624b66c805cc3ca35e588506",
+      "registrationSha256": "a840438ba8e144c838128b52de968a9870f504ec7f3c2c1b077a5df3ca410d54",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/nim",
@@ -2543,19 +3161,23 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.3.539"
     },
     {
+      "categories": [
+        "languages",
+        "formatters"
+      ],
       "descriptions": {
         "en-US": "Run OCaml files with the toplevel, and build, run, test and format dune projects.",
         "zh-CN": "使用 OCaml 顶层环境运行 OCaml 文件，并构建、运行、测试与格式化 dune 项目。"
       },
-      "detailSha256": "9a55c09493fa9f022bec76311d083135448d345930a2183a34a45e5c9127f106",
+      "detailSha256": "b5c55e4c895efc1f90c3c9b35f36384486d0304d5e894e1bf101cbf660cbb3a7",
       "download": {
-        "filesSha256": "d47d585e1c757babe5ad5b6021c70ac7e4b72ef7e39c188e74cf30c1b911472d",
+        "filesSha256": "e321b1895edbf99a339eb84b177d927a9e5bb2ad089adc9f00a81ad515802bae",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.ocaml",
       "kind": "declarative",
@@ -2567,10 +3189,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "9d44965736ff1a02c8c7fcd479693e4ee5926ceb98b28c3698654e0fa6a144ad",
+      "registrationSha256": "2b7cbd60046804b2f907d0d425c0cceb9e42017a82b9094f6caf6beb8b2368fb",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/ocaml",
@@ -2578,7 +3200,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
@@ -2620,15 +3242,18 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run Perl scripts, check their syntax and run the project's tests with prove.",
         "zh-CN": "运行 Perl 脚本，检查其语法，并使用 prove 运行项目的测试。"
       },
-      "detailSha256": "925859cca1016a44bc896c807206f419d5e860c3ce711a87ded357a0919ec293",
+      "detailSha256": "7a0ce2e9871beb0c20807d743f8c0a24f0bd02d2e13dbecdbfc8602bb44764c3",
       "download": {
-        "filesSha256": "d224ac94681623350564b323ef774fbb804f10ca34ee181082cfed545ddeaae3",
+        "filesSha256": "ed6e7dcc9c81cdc1924ac1abb1e3341d283815260b4453fed08dc552cd4ff50f",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.perl",
       "kind": "declarative",
@@ -2640,10 +3265,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "af5f5d8eb6f1e4e7abc4a1fb1a1aa7b012fddddd731a1cb9d04cf0a90527beb1",
+      "registrationSha256": "0ebdb7f7b8db2675ffbec25eda3e3f0b0e8942ac205beb2545d7fbb411699c30",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/perl",
@@ -2651,19 +3276,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run PHP files, start the built-in web server, run Composer commands and PHPUnit tests.",
         "zh-CN": "运行 PHP 文件，启动内置 Web 服务器，并运行 Composer 命令与 PHPUnit 测试。"
       },
-      "detailSha256": "8406f2c75cbf7bdc495e28d92efde6c617c93b491c11b252a276d2a8a7c043b0",
+      "detailSha256": "37b03478d02fedd3ec946f87c1b7a38a1aa4a7efc9015adcee7bb396e226f70f",
       "download": {
-        "filesSha256": "5eaf84c83d75aa8331600ae075821a9722fa2f826cd3be10ce2154ebbc0cf3fe",
+        "filesSha256": "ec3cb175bbb34631d84785a6d9268343fc547ca59d079db8a917d95cf28f2280",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.php",
       "kind": "declarative",
@@ -2675,10 +3303,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "2ca13d8a1fb09faa26fc288586271e84fb627e458b2972bceaf1da85b0a4fad3",
+      "registrationSha256": "4feb1a131b6ac8e0c86723d8177a2483c50b5d647eb6f4974cb0c9c3e8844b81",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/php",
@@ -2686,7 +3314,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
@@ -2729,15 +3357,20 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages",
+        "debuggers",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Run Python files, modules, projects, tests and notebooks, lint and type check with Ruff and mypy, manage environments with venv, uv, Poetry or conda, and insert common snippets.",
         "zh-CN": "运行 Python 文件、模块、项目、测试与笔记本，使用 Ruff 与 mypy 检查代码与类型，使用 venv、uv、Poetry 或 conda 管理环境，并提供常用代码片段。"
       },
-      "detailSha256": "787830eb3dfb130db175ee908f31ae01b920bafd215099c96b8ccfb83bad0090",
+      "detailSha256": "0273cf6e5a7d737391ba4f83bfd86fcc3efb8d680579914303fc16fb8b969635",
       "download": {
-        "filesSha256": "584b651e605945643fab3dc25f409a8e00c909f11d513ca3dd85c983e3105b75",
+        "filesSha256": "3ce26b2b225e3e00870e01cc93a7779d241ed5ef7af0bee00de7b2cda2b95deb",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/b9541fe1cd5e187799edf7d77dedb78ad0a8db04"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.python",
       "kind": "declarative",
@@ -2749,10 +3382,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "26d56f5d3c2a4cf4fd66b13120ac5e3872c6b1cf106d9ebfd9f2996ff0c8ec70",
+      "registrationSha256": "6cde47f255400288521b35c0dd1b11e120f840d9667a3c61a9049661e8d56765",
       "source": {
-        "commit": "b9541fe1cd5e187799edf7d77dedb78ad0a8db04",
-        "committedAt": "2026-12-27T19:12:03Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/python",
@@ -2760,7 +3393,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "winc": ">=0.4.0"
     },
     {
@@ -2802,15 +3435,18 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run R scripts, open the R console, restore renv dependencies and render R Markdown.",
         "zh-CN": "运行 R 脚本、打开 R 控制台、恢复 renv 依赖并渲染 R Markdown 文档。"
       },
-      "detailSha256": "e1ec5cc6ea7b76e2350be0500b93ebfbea77865046176444c5d264f75d957d17",
+      "detailSha256": "2faf459b13e75a1c685d83ae1e2e42f6f996daac95ca29708aff49d61e4e8e46",
       "download": {
-        "filesSha256": "709b91b07db58a35ee3115c0b54fcce3bfc0bc93ece7682b179940075e854155",
+        "filesSha256": "03b7f3d0da24924e0f8866eb01960ee66ccb8aa5b69de6033b5010a7b477bc67",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.r",
       "kind": "declarative",
@@ -2822,10 +3458,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "41c2a374c19d0403ce7d9c3ebb1cc97f08a8523d0c4df1fae9c901f7903ae260",
+      "registrationSha256": "f3e7e950a1000a279118e55561465cc11367cf73a62813696ed1caec9f236a57",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/r",
@@ -2833,19 +3469,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run Ruby files, install gems with Bundler, and run Rake tasks and tests.",
         "zh-CN": "运行 Ruby 文件，使用 Bundler 安装 gem，并运行 Rake 任务与测试。"
       },
-      "detailSha256": "f40afbbf470d35ef78f6e4ac7f596646e4299d8d8737a7b9a894e2c61cebf9ba",
+      "detailSha256": "a08602b7ba91c36dc1b2865e502da979d6f311af97725e6f98ad21682abdac1b",
       "download": {
-        "filesSha256": "a620944dade1a3c6884d2a8cee54695447c572cbd7ed350a51873992cb47d1df",
+        "filesSha256": "796690e72861b1fe40ce23b0576be8088ed4a8150f9085cdb882701fd3bdb066",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.ruby",
       "kind": "declarative",
@@ -2857,10 +3496,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "451f7c617e78c47eb907ae20a9ddeb6d9711897c72239c8297ff0c6660130759",
+      "registrationSha256": "9438f711d93e3b935b6cbced1781596bb12449aaacbe8874ff4eb4a74b161d66",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/ruby",
@@ -2868,19 +3507,24 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages",
+        "debuggers",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Run, build, test, lint and format Cargo projects, run single Rust files with rustc, show compiler errors in the editor, and insert common snippets.",
         "zh-CN": "运行、构建、测试、检查与格式化 Cargo 项目，以 rustc 运行单个 Rust 文件，在编辑器中显示编译错误，并提供常用代码片段。"
       },
-      "detailSha256": "59f23a9378c8a2bba9e18a4ca632f6b7153821a7c21466eb8b000c5431b531e9",
+      "detailSha256": "117071c6690df8441545c9f8ffd5073afb51f054b4180ab52842ce8b8f175a72",
       "download": {
-        "filesSha256": "b8d36bf2947d759450afe05b4597973486579c9da46a0cbb6470555b047c381a",
+        "filesSha256": "ea401fe7bb960b2c4e30de1ccf90cc7661584bef129334a185b207a20b33dc13",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.rust",
       "kind": "declarative",
@@ -2892,10 +3536,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "fba05b75036f4ac422eee0f8fb2ac142ee072e5443bc448b37e3584bbc73229a",
+      "registrationSha256": "dfaf4ba0297bc38426dbf0465910ee58665a34ef13dd3efe297f40af1f0dadcd",
       "source": {
-        "commit": "e791885ce444e6ea05783ce8556cc3d7008e9e1e",
-        "committedAt": "2026-12-26T12:14:17Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/rust",
@@ -2903,19 +3547,23 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages",
+        "formatters"
+      ],
       "descriptions": {
         "en-US": "Run Scala files with Scala CLI, format them with Scalafmt, and compile, run and test sbt projects.",
         "zh-CN": "使用 Scala CLI 运行 Scala 文件，使用 Scalafmt 格式化，以及编译、运行和测试 sbt 项目。"
       },
-      "detailSha256": "c4b54b349bf6b75c04540a9c6c750291363f8a13993dbdce61481e5256252de2",
+      "detailSha256": "e5c9bbe4b770e057f5e1e3b6c77177d10b11d0cb5a471ce5c6ddd907842ae0f9",
       "download": {
-        "filesSha256": "2a1f720d3bb810a7a4bde165f9195b498c442f6af2723fac154ce501748cb102",
+        "filesSha256": "e223a51d5c00ed88dbda67172e47918f01787b228836443a0d2e3975b97c8b83",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/36f1775bc069a4c832bc5df2f4ec3abd98965ae6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.scala",
       "kind": "declarative",
@@ -2927,10 +3575,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "59d59f47e0f18c16b0eb41865cab02f79628d8527f846d3312a8ab908992dd6d",
+      "registrationSha256": "00a4e0cc0f699aa3fe4283abedc13af19dffc57ede50c881219adffe93e1e29e",
       "source": {
-        "commit": "36f1775bc069a4c832bc5df2f4ec3abd98965ae6",
-        "committedAt": "2026-12-27T22:13:39+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/scala",
@@ -2938,19 +3586,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "winc": ">=0.3.539"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run sh, bash, zsh and PowerShell scripts, and check shell scripts with ShellCheck.",
         "zh-CN": "运行 sh、bash、zsh 与 PowerShell 脚本，并使用 ShellCheck 检查 shell 脚本。"
       },
-      "detailSha256": "6b5ea4b3e53427b05b94ea324d014f3a06b26edcae2583e0f4eee55f94790526",
+      "detailSha256": "67de8bdf50966bb597398eded2edaff232110e84c4c68911d9e940d585a94e61",
       "download": {
-        "filesSha256": "91e3614b64eb235be05cbc928b85915dae6efa08ad8440c89c1ac2fbc5045dbd",
+        "filesSha256": "98564f9b644d7eb8246295d6d176874ba672b3b8ae7ab63d0b1f046e65f35a19",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.shell",
       "kind": "declarative",
@@ -2962,10 +3613,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "4bee46d83df310f0c3a4e4fd29ada0781619c314aa007e0f90d1a3aafea4d903",
+      "registrationSha256": "de870a575b33085790a368299443276d0bf1f281a8a744e3a02fa41efa6cce92",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/shell",
@@ -2973,19 +3624,22 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Run Swift files, and build, run and test Swift packages with the swift command.",
         "zh-CN": "使用 swift 命令运行 Swift 文件，并构建、运行与测试 Swift 包。"
       },
-      "detailSha256": "75b73e9cb128fd5ec9e55802d11835a90d736bba6950237b8f2226bd100dd9f6",
+      "detailSha256": "53a12fcc4dfeb298ffffbbd32e39668282401179e263e0925bc5c798eac8459a",
       "download": {
-        "filesSha256": "70c1a560d0f8ac3f18009eb2235bc00718ee4499784433a8aeddfa51f8c5f84d",
+        "filesSha256": "df59f47297fb316dce73bd2da1b93bbf4bde502d329f0d1ee1d15881583a6f34",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.swift",
       "kind": "declarative",
@@ -2997,10 +3651,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "db192b8a5a8a5d79726863fd96f9b2329d89b40c99931533a40497deafec7595",
+      "registrationSha256": "cd85b118213d18177ea6324b424f66f146af9e0b3bccaeb07fab08c2e5fa46b0",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/swift",
@@ -3008,19 +3662,24 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "tools",
+        "formatters",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Initialize, validate, plan, apply and format Terraform or OpenTofu configurations, switch workspaces, with snippets for common blocks.",
         "zh-CN": "初始化、校验、规划、应用与格式化 Terraform 或 OpenTofu 配置，切换工作区，并提供常用配置块的代码片段。"
       },
-      "detailSha256": "cb90ec393c440a83ea5c3060a4a38399af7069e64677282cee4689e50bcafb2f",
+      "detailSha256": "e2c635a3fb61b9fbcdccc30ad77fa44a44a0921091c1c83838a02b8e55b3f184",
       "download": {
-        "filesSha256": "c139e0379396ff6a2b05e5dd43ec4c276d755daea4278f625a1e213d2e468be8",
+        "filesSha256": "c5bf24aa2c3b832293ac756b77ea6b4425eca1d1202db9307fd98f698d6e7026",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.terraform",
       "kind": "declarative",
@@ -3032,10 +3691,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "9e47a2bd67e78683831373e3ecc307d4862d72868947c7b7c2154f612fa27205",
+      "registrationSha256": "da354aa7e55ee03fd27a7663b5ece555f0f3a902ff41fe4ba63a687ea002b2bb",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/terraform",
@@ -3043,7 +3702,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "winc": ">=0.2.713"
     },
     {
@@ -3055,11 +3714,11 @@
         "en-US": "Preview Typst documents beside the source as you type.",
         "zh-CN": "在源码旁实时预览 Typst 文档。"
       },
-      "detailSha256": "0b10daba5d1a2247bed59ee1198f590de2410b377fa9dca28fd2ea9fb2e63aed",
+      "detailSha256": "ae3b411e0c24208f1cc27535c4cd1fe9d5d20e5c51362273f3fbe6e018a5fe63",
       "download": {
-        "filesSha256": "438d2a69d0d5e9004462c877959948bf093dd2c4e749c05171cac3275e43701a",
+        "filesSha256": "daac2c9384315eccc3bedd4a5f4bad1329b5b374fb04b2bf5233ba2b9e12de95",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/36f1775bc069a4c832bc5df2f4ec3abd98965ae6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/44feab1dc9f1e4cc93f992aeadbebf7b52b09b50"
       },
       "id": "winc.typst",
       "kind": "code",
@@ -3072,10 +3731,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "f407691e895d7a1299f468eda2df6ba34f6cd46b0a872b2c49ef2468687d8e21",
+      "registrationSha256": "8ddc8739571e0fdfab7c9fa7915d8fa0f087e220f0da4cd9566cd37aee579de0",
       "source": {
-        "commit": "36f1775bc069a4c832bc5df2f4ec3abd98965ae6",
-        "committedAt": "2026-12-27T22:13:39+08:00",
+        "commit": "44feab1dc9f1e4cc93f992aeadbebf7b52b09b50",
+        "committedAt": "2026-12-29T04:51:48Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/typst",
@@ -3083,19 +3742,23 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages",
+        "formatters"
+      ],
       "descriptions": {
         "en-US": "Run Zig files, and build, run, test and format Zig projects with the zig command.",
         "zh-CN": "使用 zig 命令运行 Zig 文件，以及构建、运行、测试和格式化 Zig 项目。"
       },
-      "detailSha256": "856b6737afa79dcca8bbe9a3d68c7cff501d8b235bbae8b93029b954a03e125d",
+      "detailSha256": "0d9e33d08ef8a7432df3a771a2b5d21e2399a94828e8977f1dd2339963a30b0a",
       "download": {
-        "filesSha256": "60cf984539ee95067ee2dd00ff95491b113f0cf2587de00b099cfd9c2bd86fcb",
+        "filesSha256": "b51949e071d4a8ec644912bfd6f2bd369ba7e7cbf48a01f56c8169dd2640b500",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/dd4964cf847a1a80b6c17b461c96508163ea28d6"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/8f4bb0c97e8c9b24ec8dae6976051a9515facfca"
       },
       "id": "winc.zig",
       "kind": "declarative",
@@ -3107,10 +3770,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "3870170e586846bcad2f2a1e09758d6fc98e8bebd679b2a656db198ea0deb898",
+      "registrationSha256": "2e40943c99db45470162a36588a66804d565fa84c420ee85904df9de2766dc04",
       "source": {
-        "commit": "dd4964cf847a1a80b6c17b461c96508163ea28d6",
-        "committedAt": "2026-12-25T14:46:31Z",
+        "commit": "8f4bb0c97e8c9b24ec8dae6976051a9515facfca",
+        "committedAt": "2026-12-28T14:51:28Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/zig",
@@ -3118,7 +3781,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "winc": ">=0.2.713"
     },
     {
@@ -3358,8 +4021,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:38:53+00:00",
-  "registryCommit": "3ef7583fd7fe469797a470d227639a320e612ea9",
+  "publishedAt": "2026-12-29T14:17:52+00:00",
+  "registryCommit": "4275ac95e0d051dc6325fca2e781bcd5e91cb860",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
