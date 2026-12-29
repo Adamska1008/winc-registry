@@ -586,11 +586,11 @@
       "descriptions": {
         "en-US": "Elvish language support: syntax highlighting, snippets, run and compile checks, and the built-in Elvish language server (elvish -lsp)."
       },
-      "detailSha256": "5e6a6535385d57fcb865b3b6ba9ffcd7cb3a500958bae54fbce4b5202ac5e220",
+      "detailSha256": "860001da8608b6c8e8e8d897e388cfebb20b1376ea5a9f1a379de987e574f002",
       "download": {
-        "filesSha256": "74f019783a0726786bc9f404549cd8134ca00c1ef726650b21dba2e060ffdc72",
+        "filesSha256": "bd21bdde1c3ab318223a5c052828a9eccd60f1f45cc0cf9b08c24d0f0df16763",
         "type": "github-archive",
-        "url": "https://codeload.github.com/iandol/winc-elvish/zip/3253cfb4a3353c58930d429a971f628f9c305899"
+        "url": "https://codeload.github.com/iandol/winc-elvish/zip/21091bba9522a30f7b053e0324d2640a1cb57ec9"
       },
       "id": "iandol.elvish",
       "kind": "declarative",
@@ -601,10 +601,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "436c1f9012a2b780d51d7e0460f51dab03501aca157fd770066660cee54ad905",
+      "registrationSha256": "5d5a197c64ee3dfe309f974d8d9aba415dd3985333d09cdcff327927b580d433",
       "source": {
-        "commit": "3253cfb4a3353c58930d429a971f628f9c305899",
-        "committedAt": "2026-12-25T08:00:17+08:00",
+        "commit": "21091bba9522a30f7b053e0324d2640a1cb57ec9",
+        "committedAt": "2026-12-29T18:23:07+08:00",
         "official": false,
         "ownerId": "153905",
         "path": "plugins/elvish",
@@ -612,7 +612,7 @@
         "url": "https://github.com/iandol/winc-elvish"
       },
       "status": "active",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "winc": ">=0.3.978"
     },
     {
@@ -896,11 +896,11 @@
         "en-US": "When the project is hosted on GitHub, open the file page from the file tree and the repository home from the status bar.",
         "zh-CN": "当项目托管在 GitHub 上时，从文件树打开文件详情页，从状态栏打开仓库主页。"
       },
-      "detailSha256": "64375d6521e0017ef47becb681040395ea2962e8aefd8695bd38fa9608cfe5cd",
+      "detailSha256": "6b33a2bd3d4294e71c78add8525b3efb01ee91ae141c1b0854f32c3f64a55b13",
       "download": {
-        "filesSha256": "205bd6e442f23ce8b8d2c58b0ebb3714be0671b197983f4dba58b1324e76adea",
+        "filesSha256": "81d69c67d73c52d31c5b3ba63b526baa18f02860f1591fa82f079a42c7867eaa",
         "type": "github-archive",
-        "url": "https://codeload.github.com/jaywcjlove/winc-open-on-github/zip/293f85d3b6ab3f44d3e71e3d3df36c7e83bb17be"
+        "url": "https://codeload.github.com/jaywcjlove/winc-open-on-github/zip/14f1d27c5f2f44f2ccdefcbfa311e3dc47b92cf5"
       },
       "id": "jaywcjlove.open-on-github",
       "kind": "code",
@@ -912,10 +912,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "cd9911bc8b54607942a80a79fba5110c5756ea10d11f6acc924bc7ce956ca00b",
+      "registrationSha256": "fc85fd5194c2a21270858d60b3eb978b6a49dfc35eb8bcc95358c3ce9ae61d16",
       "source": {
-        "commit": "293f85d3b6ab3f44d3e71e3d3df36c7e83bb17be",
-        "committedAt": "2026-12-28T10:23:17+08:00",
+        "commit": "14f1d27c5f2f44f2ccdefcbfa311e3dc47b92cf5",
+        "committedAt": "2026-12-29T13:14:39+08:00",
         "official": false,
         "ownerId": "1680273",
         "path": "plugins/open-on-github",
@@ -923,7 +923,7 @@
         "url": "https://github.com/jaywcjlove/winc-open-on-github"
       },
       "status": "active",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "winc": ">=0.4.0"
     },
     {
@@ -1044,14 +1044,17 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "debuggers"
+      ],
       "descriptions": {
         "en-US": "Debug Chrome pages in Winc with Chrome DevTools Protocol via js-debug."
       },
-      "detailSha256": "f2e8fad3ba7dacbf55af40686726d55148ba2493f8d53b39411870410e1ca6a9",
+      "detailSha256": "6d2a897d3627db7e5f16a5f46ca63dcfdf43d409604f522a8cab8c06bd4d9d6c",
       "download": {
-        "filesSha256": "6b3a3e38527bb5841ad4b21aaf1287db8d7b736048329ab8e01a2d6f4623216f",
+        "filesSha256": "4d28f9f3c135c5e24aadb02b47c1ad9bcfa49a6702d2bda6e4af13b78dec9dc7",
         "type": "github-archive",
-        "url": "https://codeload.github.com/kakamatong/winc-chrome-debug/zip/5a4d9fed17c09a763b8a7477e5904328cb34aca0"
+        "url": "https://codeload.github.com/kakamatong/winc-chrome-debug/zip/9cb2f50bf15ed49779c2c594bc9de5453ecd8d2a"
       },
       "id": "kakamatong.chrome-debug",
       "kind": "declarative",
@@ -1062,10 +1065,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "ceb0d456585ba0f7dbcc5e14df55135eda3c6a803916887a2ae312fa5d619c6b",
+      "registrationSha256": "be1d1b40ac50965c9c8817b8517a93b9a7e61022960ca048514e3ffe86e00527",
       "source": {
-        "commit": "5a4d9fed17c09a763b8a7477e5904328cb34aca0",
-        "committedAt": "2026-12-28T11:14:38+08:00",
+        "commit": "9cb2f50bf15ed49779c2c594bc9de5453ecd8d2a",
+        "committedAt": "2026-12-29T08:42:06+08:00",
         "official": false,
         "ownerId": "12620172",
         "path": "plugins/chrome-debug",
@@ -1073,7 +1076,7 @@
         "url": "https://github.com/kakamatong/winc-chrome-debug"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "winc": ">=0.4.0"
     },
     {
@@ -1084,11 +1087,11 @@
         "en-US": "Preview AVIF, HEIC, HEIF, JPEG XL, PSD, ICNS, TGA, QOI, DDS, EXR, HDR and Netpbm images in zoomable tabs.",
         "zh-CN": "在可缩放的标签页中预览 AVIF、HEIC、HEIF、JPEG XL、PSD、ICNS、TGA、QOI、DDS、EXR、HDR 和 Netpbm 图片。"
       },
-      "detailSha256": "39d3fdc6141d65628a51f1adec5b211d3c17975e3de765a7384f924e07114a08",
+      "detailSha256": "4cd2f54aa3e1228c268245243d74fd5b27f1c9c97c05448409b0b6d1e328be0c",
       "download": {
-        "filesSha256": "62ca1813712adf647fe63404dad865295f23a3be4a2aa834134230f5b6b61955",
+        "filesSha256": "9416421ac500d8743f01b494f710ae43df1e3b36858139b529efff2a3684b83b",
         "type": "github-archive",
-        "url": "https://codeload.github.com/kimbleex/winc-image-preview/zip/bdc4db7d6ab6a74f17f8d9630bea1149fa53cec6"
+        "url": "https://codeload.github.com/kimbleex/winc-image-preview/zip/a334abcf1a5b563e70606a0f4599c7749119aec1"
       },
       "id": "kimbleex.image-preview",
       "kind": "code",
@@ -1100,10 +1103,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "80a084a16f4aa31972c85c5b15a9b5f6ad9407afe49519312c6addbee7d449b4",
+      "registrationSha256": "1f0ea43d9dd32fd18cfe7cb9faff6243bd529c32f720edcf1c62dc5a7159dd58",
       "source": {
-        "commit": "bdc4db7d6ab6a74f17f8d9630bea1149fa53cec6",
-        "committedAt": "2026-12-28T18:29:21+08:00",
+        "commit": "a334abcf1a5b563e70606a0f4599c7749119aec1",
+        "committedAt": "2026-12-29T10:39:31+08:00",
         "official": false,
         "ownerId": "173974903",
         "path": "plugins/image-preview",
@@ -1111,7 +1114,7 @@
         "url": "https://github.com/kimbleex/winc-image-preview"
       },
       "status": "active",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "winc": ">=0.4.0"
     },
     {
@@ -1451,11 +1454,11 @@
       "descriptions": {
         "en-US": "在编辑区标签页中旋转、平移和缩放本地及 SSH 远程工作区的 OBJ、STL 和 GLB 模型。"
       },
-      "detailSha256": "55b6bee9f9d2de3c4d0fd651aaeec8fedd153bbfbe1e6e5083ab6dbcd3660e51",
+      "detailSha256": "2e70a1a7abd1f29113241ea89fb41aee78127f9560d7a5d88ab52c5e5b6b6810",
       "download": {
-        "filesSha256": "ae8e26ee9684de12ddbb51dcba04b0a9c22ff69a269dff1eb9a7bf57a90eaec1",
+        "filesSha256": "33b28b0c1d99f31013c10d96e659bb39a7c3d448336ae9bacb4eda4fb0e6b847",
         "type": "github-archive",
-        "url": "https://codeload.github.com/Rehtt/winc-3d/zip/1fe6fbc48f05d5f834f002488f915317c984fe25"
+        "url": "https://codeload.github.com/Rehtt/winc-3d/zip/db37ee53fcf0054544ea14ddc72ba4e2518e4d75"
       },
       "id": "rehtt.winc-3d",
       "kind": "code",
@@ -1466,10 +1469,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "4cff4aa305fcbdb81f3922550c9492b49c31d0afc1aec965e5bf7d0feadac638",
+      "registrationSha256": "03266d8fe2226e555accb2ac876f507263e3a58054d8d6126a25c7c55c7752e8",
       "source": {
-        "commit": "1fe6fbc48f05d5f834f002488f915317c984fe25",
-        "committedAt": "2026-12-28T08:48:21Z",
+        "commit": "db37ee53fcf0054544ea14ddc72ba4e2518e4d75",
+        "committedAt": "2026-12-29T01:50:47Z",
         "official": false,
         "ownerId": "28680927",
         "path": "plugins/winc-3d",
@@ -1477,7 +1480,7 @@
         "url": "https://github.com/Rehtt/winc-3d"
       },
       "status": "active",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "winc": ">=0.4.0"
     },
     {
@@ -1522,11 +1525,11 @@
         "en-US": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
         "tr-TR": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır."
       },
-      "detailSha256": "d7f9e878a5d4d6ab6422fc0ba9bbaed013b030c94967b01aebd42659ae3830d5",
+      "detailSha256": "8119c0e280da1b41ee2a5c4d7f2a55b0ec6f9c13a7bef1c42ef6d0cf9f29b7ea",
       "download": {
-        "filesSha256": "d1b771dc455323fb6ec96dac704fb206215c03d84e75b933e9eb332a6b99f3b9",
+        "filesSha256": "5eb52539ce910427e436a2822d3d6e5266de973a08c3a233e65c3c6bfb0bae26",
         "type": "github-archive",
-        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/d60d7504a374e2b6351f44ae5b9057f070e3d326"
+        "url": "https://codeload.github.com/safabey/safabey-winc-plugins/zip/3958162ed37d040bf60dde30df36525f486db1f5"
       },
       "id": "safabey.marpforwinc",
       "kind": "declarative",
@@ -1538,10 +1541,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "3270429ae4089527039d34a94ccd3034caebf459e536e9e18cf6203af68c2dae",
+      "registrationSha256": "d589b588de3bf750396254b0c85d72c005018dc8edde4dc1721c90b1d9c0240e",
       "source": {
-        "commit": "d60d7504a374e2b6351f44ae5b9057f070e3d326",
-        "committedAt": "2026-12-28T20:24:23+03:00",
+        "commit": "3958162ed37d040bf60dde30df36525f486db1f5",
+        "committedAt": "2026-12-28T23:54:45+03:00",
         "official": false,
         "ownerId": "173794567",
         "path": "plugins/MarpForWinc",
@@ -1549,7 +1552,7 @@
         "url": "https://github.com/safabey/safabey-winc-plugins"
       },
       "status": "active",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "winc": ">=0.4.0"
     },
     {
@@ -3865,8 +3868,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-29T04:53:01+00:00",
-  "registryCommit": "65d18cc1ae3f9a36a045d714678bca24ba7c6fe0",
+  "publishedAt": "2026-12-29T14:16:39+00:00",
+  "registryCommit": "e4199f26f8fcc6c64687608fc1e1b877315cbd81",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
