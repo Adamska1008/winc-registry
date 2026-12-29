@@ -1075,6 +1075,40 @@
     },
     {
       "categories": [
+        "themes"
+      ],
+      "descriptions": {
+        "en-US": "Dracula Theme for Winc."
+      },
+      "detailSha256": "3a5b90d692c55ffd85d2e5c352042589489eebc82b1e41c3de4ad70d27a5d307",
+      "download": {
+        "filesSha256": "305d487c33820311679c4fbe04794386a229b93c23ac52afef06fc26a63d3029",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/JmyFilm/winc/zip/7691bac873e3b57375c0e6758984614ce637dcf5"
+      },
+      "id": "jmyfilm.dracula",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Dracula Theme"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "57304b790b80871286dc7762a451c03050d6e2073b10e0c0f434ff83d6649e3d",
+      "source": {
+        "commit": "7691bac873e3b57375c0e6758984614ce637dcf5",
+        "committedAt": "2026-12-29T15:12:09+08:00",
+        "official": false,
+        "ownerId": "42228457",
+        "path": "plugins/dracula",
+        "repositoryId": "1492595820",
+        "url": "https://github.com/JmyFilm/winc"
+      },
+      "status": "active",
+      "version": "1.2.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages"
       ],
       "descriptions": {
@@ -3983,6 +4017,49 @@
         "tools"
       ],
       "descriptions": {
+        "en-US": "Save local and SSH project folders, browse them by group and tag, and open them quickly in a new or the current window.",
+        "zh-CN": "保存本地和 SSH 项目目录，按分组和标签查看，并在新窗口或当前窗口中快速打开。"
+      },
+      "detailSha256": "76e5fd5bccdbc09b8c1b6df5c1f6143bceb81da5a8db02e5bf087ea70a6ddebe",
+      "download": {
+        "filesSha256": "935240a40f37c3470a39ea16631f1035c6d39562793a6e7b61b980e03bc2b1d3",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/ZhengqiaoWang/winc-projects-manager/zip/a9f110c49791eb00c77a914340a99b0409138a3f"
+      },
+      "id": "zhengqiaowang.winc-projects-manager",
+      "kind": "code",
+      "names": {
+        "en-US": "winc-projects-manager",
+        "zh-CN": "winc-projects-manager"
+      },
+      "permissions": [
+        "file",
+        "process",
+        "projects"
+      ],
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "registrationSha256": "f9f682a440ac7d626b6a57fd911d227d7a5d4432f78b51a1718907cb7d975f6b",
+      "source": {
+        "commit": "a9f110c49791eb00c77a914340a99b0409138a3f",
+        "committedAt": "2026-12-29T08:42:15+08:00",
+        "official": false,
+        "ownerId": "44991006",
+        "path": "plugins/winc-projects-manager",
+        "repositoryId": "1514953333",
+        "url": "https://github.com/ZhengqiaoWang/winc-projects-manager"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
         "en-US": "Back up Winc settings and installed plugins to WebDAV, and restore trusted snapshots.",
         "zh-CN": "将 Winc 设置和已安装插件备份到 WebDAV，并从可信快照恢复。"
       },
@@ -4021,8 +4098,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-29T14:17:52+00:00",
-  "registryCommit": "4275ac95e0d051dc6325fca2e781bcd5e91cb860",
+  "publishedAt": "2026-12-29T14:19:46+00:00",
+  "registryCommit": "a80269ee174fb3a51b46d81b1a5c4d9899a3ccd2",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
