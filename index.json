@@ -1627,6 +1627,44 @@
     },
     {
       "categories": [
+        "languages"
+      ],
+      "descriptions": {
+        "en-US": "NSIS script and language file support for Winc: syntax highlighting, comments, editor defaults, and a language server with cross-file go-to-definition, declaration, implementation, find-references, semantic tokens and inlay hints for .nsi, .nsh, .bnsi, .bnsh and .nlf files.",
+        "zh-CN": "为 Winc 提供 NSIS 脚本与语言文件支持：语法高亮、注释、编辑器默认设置，以及支持跨文件跳转定义、声明、实现、查找引用、语义标记与内联提示的语言服务器，适用于 .nsi、.nsh、.bnsi、.bnsh 和 .nlf 文件。"
+      },
+      "detailSha256": "a86f35ce835070fe4d9e54f6ec01a52dff6b005a75bab51a506b922502a5e2e0",
+      "download": {
+        "filesSha256": "572842adbb90431e737bae8e867cef7da2de709a7196680b94f8769a541be5f7",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/remloyal/winc-nsis/zip/c2a604ebbc0f840dfc15c4e85bf01f56757356d2"
+      },
+      "id": "remloyal.nsis",
+      "kind": "declarative",
+      "names": {
+        "en-US": "NSIS",
+        "zh-CN": "NSIS"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "36961d3c12f5d8c39fe485b753cbe98c4087459dcd7195e1b1be708a9914d852",
+      "source": {
+        "commit": "c2a604ebbc0f840dfc15c4e85bf01f56757356d2",
+        "committedAt": "2026-12-30T02:04:32+08:00",
+        "official": false,
+        "ownerId": "93071492",
+        "path": "plugins/nsis",
+        "repositoryId": "1516078299",
+        "url": "https://github.com/remloyal/winc-nsis"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "localizations"
       ],
       "descriptions": {
@@ -4139,8 +4177,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-29T17:50:46+00:00",
-  "registryCommit": "15f6e11ca8ef844104cd9c88f9010f4d9e6b490d",
+  "publishedAt": "2026-12-29T19:36:28+00:00",
+  "registryCommit": "81ceae5a207f483ff4b95b2e9c2a5d4928964b57",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
