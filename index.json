@@ -44,6 +44,45 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "在 Winc 中拖动卡片、安排日期并搜索本地任务。A local task board with drag-and-drop, filters and search."
+      },
+      "detailSha256": "1a1126ee5c3e6f2f5c8b2da7fbed7e2bd0723785503c193f77bcf3c327be2e8f",
+      "download": {
+        "filesSha256": "ae7414437dad6e90dac4361cd50c73c0236b62cf524830eacc13033d12e94401",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/920171519/winc-kanban/zip/603262193119f8aa33af95fd93d14f952a1b3111"
+      },
+      "id": "920171519.kanban",
+      "kind": "code",
+      "names": {
+        "en-US": "个人看板 · Kanban"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "registrationSha256": "fefa0765598b94cfa62dbdd7684915718264f5b01f5484ba8af394cb34c11fc4",
+      "source": {
+        "commit": "603262193119f8aa33af95fd93d14f952a1b3111",
+        "committedAt": "2026-12-29T09:03:11+08:00",
+        "official": false,
+        "ownerId": "50270176",
+        "path": "plugins/kanban",
+        "repositoryId": "1515398814",
+        "url": "https://github.com/920171519/winc-kanban"
+      },
+      "status": "active",
+      "version": "0.3.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "snippets",
         "viewers"
@@ -232,6 +271,39 @@
       "status": "active",
       "version": "0.1.0",
       "winc": ">=0.3.978"
+    },
+    {
+      "descriptions": {
+        "en-US": "Shows Material-style file icons by name and extension in the file tree, tabs and search results.",
+        "zh-CN": "根据文件名和扩展名，在文件树、标签页和搜索结果中显示 Material 风格的文件图标。"
+      },
+      "detailSha256": "e4fcfdcf147384985f28865cf5782ed7fd445cb5805326f13ab96360163dc8ae",
+      "download": {
+        "filesSha256": "ff6b33de4523e06c90db9361d912ddacdb54a7d0932ad7306343305133bfb43f",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/chinring7/winc-material-icon-theme/zip/409327da089bd97ef85883c0c89565b0cbdd2784"
+      },
+      "id": "chinring7.winc-material-icon-theme",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Winc Material Icon Theme",
+        "zh-CN": "Winc Material Icon Theme"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "a700a712094fc13e90af5813a9114385afa5faa21b381cc983573bb98b8cf362",
+      "source": {
+        "commit": "409327da089bd97ef85883c0c89565b0cbdd2784",
+        "committedAt": "2026-12-28T16:21:46+08:00",
+        "official": false,
+        "ownerId": "160372878",
+        "path": "plugins/winc-material-icon-theme",
+        "repositoryId": "1514828620",
+        "url": "https://github.com/chinring7/winc-material-icon-theme"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -1080,6 +1152,42 @@
       "winc": ">=0.4.0"
     },
     {
+      "descriptions": {
+        "en-US": "按 Codex 回合记录文件变化，查看差异、恢复文件或撤销恢复。"
+      },
+      "detailSha256": "6a391aef1546209960024d406de6f02a0ec79a8b8941a9d4822c1a7f58888d5f",
+      "download": {
+        "filesSha256": "ec868578842d1c0abbf007e17c7409e94c9cdd6b29fcbc278b6d8661dc00cb27",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/32cacc732d01c191152059cc87a4b182bc62e0ac"
+      },
+      "id": "karson1992.edit-timeline",
+      "kind": "code",
+      "names": {
+        "en-US": "Edit Timeline for Codex"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "201fb63e0049f8ae17397cebe33254539732770ab4c313e514857076f1453a86",
+      "source": {
+        "commit": "32cacc732d01c191152059cc87a4b182bc62e0ac",
+        "committedAt": "2026-12-29T10:51:22+08:00",
+        "official": false,
+        "ownerId": "278322017",
+        "path": "plugins/timeline",
+        "repositoryId": "1515977981",
+        "url": "https://github.com/qiukangsong1992-sketch/edit-timeline-winc"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
+    },
+    {
       "categories": [
         "viewers"
       ],
@@ -1658,6 +1766,51 @@
       "status": "active",
       "version": "1.0.0",
       "winc": ">=0.3.978"
+    },
+    {
+      "categories": [
+        "ai",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Send the current selection to the pi prompt in a terminal as @file#Lstart-end.",
+        "zh-CN": "把当前选区以 @文件#L行号 的形式发送到终端中运行的 pi 输入框。"
+      },
+      "detailSha256": "68c22eab7ef92a286677539d0a66ffefa2ecfb2392cff7584d5db02ddbd4d2ca",
+      "download": {
+        "filesSha256": "7bfc52fba12a0b97ffe55da1a176298ef16c93c114f6161fd889845ddcc86f57",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/Veng0923/winc-pi-agent/zip/4ef7dee4b197556fb9d23cf0221be0bed6756682"
+      },
+      "id": "veng0923.pi-mention",
+      "kind": "code",
+      "names": {
+        "en-US": "Pi Selection Mention",
+        "zh-CN": "Pi 选区引用"
+      },
+      "permissions": [
+        "file",
+        "process",
+        "terminals"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "4d8fff160c4a2f0ada4ba6c1aafdb45209dde193f5bee8a2e12480e9d1ff60c7",
+      "source": {
+        "commit": "4ef7dee4b197556fb9d23cf0221be0bed6756682",
+        "committedAt": "2026-12-29T09:05:18+08:00",
+        "official": false,
+        "ownerId": "34118386",
+        "path": "plugins/pi-mention",
+        "repositoryId": "1514697357",
+        "url": "https://github.com/Veng0923/winc-pi-agent"
+      },
+      "status": "active",
+      "version": "0.1.2",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -3868,8 +4021,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-29T14:16:39+00:00",
-  "registryCommit": "e4199f26f8fcc6c64687608fc1e1b877315cbd81",
+  "publishedAt": "2026-12-29T14:17:52+00:00",
+  "registryCommit": "4275ac95e0d051dc6325fca2e781bcd5e91cb860",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
