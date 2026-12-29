@@ -2,8 +2,8 @@ repository = "JmyFilm/winc"
 owner_id = 42228457
 repository_id = 1492595820
 path = "plugins/dracula"
-version = "1.2.0"
-commit = "c4d0404aef5f98d2b69ec778f576f1ac2087a7b7"
+version = "1.2.1"
+commit = "7691bac873e3b57375c0e6758984614ce637dcf5"
 
 [[authors]]
 name = "JmyFilm"
