@@ -1814,6 +1814,80 @@
     },
     {
       "categories": [
+        "languages"
+      ],
+      "descriptions": {
+        "en-US": "Show translations for calls such as strings('key'), t('key'), $t('key') or i18n.t('key') as inline hints, with multi-language hover details. Configurable i18n directory, function names and preview language, with a TypeScript language server proxy.",
+        "zh-CN": "为 strings('key')、t('key')、$t('key')、i18n.t('key') 等翻译调用显示内联译文提示和悬停多语言详情；支持配置 i18n 目录、函数名和预览语言，并代理 TypeScript 语言服务器。"
+      },
+      "detailSha256": "1beb9773226bb0be3d1da80d3da82db560e96117855731560725dbca8edf6cc8",
+      "download": {
+        "filesSha256": "93c85d1dc46e9cdbb66b09263aa2415eb9cbd3d92c9094c2ac41029497655314",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/shuigouxioayu/winc-plugins/zip/8cfcf8e617a3e1bd02ecf6d186e9d8a8de0b62b3"
+      },
+      "id": "shuigouxioayu.i18n-preview",
+      "kind": "declarative",
+      "names": {
+        "en-US": "i18n Preview",
+        "zh-CN": "i18n 预览"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "b5b580a4a293f8044fe694bc37728d1042048c5a07ec3b35c0a961fbb7c5004a",
+      "source": {
+        "commit": "8cfcf8e617a3e1bd02ecf6d186e9d8a8de0b62b3",
+        "committedAt": "2026-12-25T15:44:15+08:00",
+        "official": false,
+        "ownerId": "45066947",
+        "path": "plugins/i18n-preview",
+        "repositoryId": "1517409885",
+        "url": "https://github.com/shuigouxioayu/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "categories": [
+        "snippets"
+      ],
+      "descriptions": {
+        "en-US": "React Native code snippets for components, lists, forms, modals, styles, Platform, Alert, Linking and common hooks. Works with Winc's built-in JavaScript, TypeScript and TSX support.",
+        "zh-CN": "面向 React Native 的常用代码片段：组件、列表、输入框、弹窗、样式、Platform、Alert、Linking 和常用 Hooks。配合 Winc 内置的 JavaScript、TypeScript、TSX 支持使用。"
+      },
+      "detailSha256": "5309ef9a0b9494a86eec4ab26ba5e92c1445de6d2766fa9acf6486aa4ac8eca9",
+      "download": {
+        "filesSha256": "6fa50cd9c6d97527e758fd228b980938166e9a5e76d5a35e56afd0eb2f1c4513",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/shuigouxioayu/winc-plugins/zip/8cfcf8e617a3e1bd02ecf6d186e9d8a8de0b62b3"
+      },
+      "id": "shuigouxioayu.react-native",
+      "kind": "declarative",
+      "names": {
+        "en-US": "React Native Snippets",
+        "zh-CN": "React Native 代码片段"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "36572591a842c39c04e2860fd1608b1ff3dc1fc4ac65313a2b009d034f5b9c70",
+      "source": {
+        "commit": "8cfcf8e617a3e1bd02ecf6d186e9d8a8de0b62b3",
+        "committedAt": "2026-12-25T15:44:15+08:00",
+        "official": false,
+        "ownerId": "45066947",
+        "path": "plugins/react-native",
+        "repositoryId": "1517409885",
+        "url": "https://github.com/shuigouxioayu/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "categories": [
         "themes"
       ],
       "descriptions": {
@@ -4177,8 +4251,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-29T22:09:12+00:00",
-  "registryCommit": "e9fbdc388d23e3e846a1432fb540a38da9a128cc",
+  "publishedAt": "2026-12-30T01:31:16+00:00",
+  "registryCommit": "f7e7cacaaaf236e7bd38accd52c243c63c614aaa",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
