@@ -348,6 +348,49 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Shows the current file's size directly in the status bar.",
+        "zh-CN": "在状态栏直接显示当前文件的大小。"
+      },
+      "detailSha256": "aff1fffbdbcecbc0215a0f7d1f411eeec4354f61627b6bbd5813fa689730aaf0",
+      "download": {
+        "filesSha256": "a429972613e5b3c93eb2d8ab1ff4b776b52535079b1b960d8c6a08c1ed7a466a",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/xrr2016/winc-file-size/zip/ca8bde74d876156658869a46313914f1da9f7457"
+      },
+      "id": "coldstoneboy.file-size",
+      "kind": "code",
+      "names": {
+        "en-US": "File Size",
+        "zh-CN": "文件大小"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "registrationSha256": "8734b9730419a1dd5517b8fc00c7627e99a17ebe028ad8049e2fa48548050c54",
+      "source": {
+        "commit": "ca8bde74d876156658869a46313914f1da9f7457",
+        "committedAt": "2026-12-29T23:49:03Z",
+        "official": false,
+        "ownerId": "18013127",
+        "path": "plugins/file-size",
+        "repositoryId": "1514456319",
+        "url": "https://github.com/xrr2016/winc-file-size"
+      },
+      "status": "active",
+      "version": "0.5.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages"
       ],
       "descriptions": {
@@ -4251,8 +4294,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-30T01:31:16+00:00",
-  "registryCommit": "f7e7cacaaaf236e7bd38accd52c243c63c614aaa",
+  "publishedAt": "2026-12-30T01:32:47+00:00",
+  "registryCommit": "d50d357e5134db151b2c123f12adff685d3dfb29",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
