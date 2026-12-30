@@ -614,6 +614,47 @@
     },
     {
       "categories": [
+        "viewers",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Independent native diagram editor for Winc with native UI controls, draw.io file compatibility, and no WebView"
+      },
+      "detailSha256": "ef95a7f6415d4b08726a56ab086d7a2ffcc51b38357c8670485c6c44580fe734",
+      "download": {
+        "filesSha256": "8772af0824dfa7fadecbded61f3e89e1acfccbb0155058b69fa62fe55af13475",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/EthanDot666/winc-native-diagrams/zip/bc5f13d7a930b7d064ec3c614df2515e34b9f3bb"
+      },
+      "id": "dot.drawio-native",
+      "kind": "code",
+      "names": {
+        "en-US": "Native Diagrams"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "registrationSha256": "97ae9011fc85a5953a1852aaec8734b8ed96040af547068b2b59443f3607d6e3",
+      "source": {
+        "commit": "bc5f13d7a930b7d064ec3c614df2515e34b9f3bb",
+        "committedAt": "2026-12-30T10:01:15+08:00",
+        "official": false,
+        "ownerId": "374635107",
+        "path": "plugins/native-diagrams",
+        "repositoryId": "1514934943",
+        "url": "https://github.com/EthanDot666/winc-native-diagrams"
+      },
+      "status": "active",
+      "version": "1.0.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "formatters"
       ],
@@ -648,6 +689,44 @@
       "status": "active",
       "version": "0.1.0",
       "winc": ">=0.3.798"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Manage todo lists inside markdown files with ease.",
+        "zh-CN": "轻松管理 Markdown 文件中的待办清单。"
+      },
+      "detailSha256": "d19f721eca5aa9133396e9246635bf8c9385686876eb631ab3620a7004db4f3f",
+      "download": {
+        "filesSha256": "be61f6019f27b9c79efcb6b4a5ac0e57926c03738255c83a450cb2510d6c051e",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/dy228a/winc-markdown-todo/zip/8f8549c3790ad0d98fcab82628763cb5b864552d"
+      },
+      "id": "dy228a.markdown-todo",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Markdown Todo",
+        "zh-CN": "Markdown Todo"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "bbd2cdf8462da1ec8ac73177de1c21433159cb04739806b21fd5f72ad31179d9",
+      "source": {
+        "commit": "8f8549c3790ad0d98fcab82628763cb5b864552d",
+        "committedAt": "2026-12-30T10:02:49+08:00",
+        "official": false,
+        "ownerId": "29329172",
+        "path": "plugins/dy228a.markdown-todo",
+        "repositoryId": "1515987427",
+        "url": "https://github.com/dy228a/winc-markdown-todo"
+      },
+      "status": "active",
+      "version": "1.0.1",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -4336,8 +4415,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-30T03:35:37+00:00",
-  "registryCommit": "b696c14c1c6c0fd227c594f8fbd0d3a3eb0fa057",
+  "publishedAt": "2026-12-30T03:37:23+00:00",
+  "registryCommit": "638781a961f097dbfe5609440bc6444a907189d8",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
